@@ -1,0 +1,301 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<https://fhir.monespacesante.fr/ref/agenda/Bundle/7ba6f061-8f93-46ca-a57e-5839ae9f4b0d> a fhir:Bundle ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "7ba6f061-8f93-46ca-a57e-5839ae9f4b0d"] ;
+  fhir:Resource.meta [
+     fhir:Meta.lastUpdated [ fhir:value "2022-10-27T14:35:10.859+02:00"^^xsd:dateTime ]
+  ] ;
+  fhir:Resource.language [ fhir:value "en"] ;
+  fhir:Bundle.type [ fhir:value "searchset"] ;
+  fhir:Bundle.link [
+     fhir:index -1 ;
+     fhir:Bundle.link.relation [ fhir:value "self" ] ;
+     fhir:Bundle.link.url [ fhir:value "https://api-agenda-backend-intnext.apps.cne2opsin1clu01.cnam-ens.atos.net/fhir/Appointment?date=gt2000-09-04&date=lt2050-09-12&subject.identifier=idpe-sara-01" ]
+  ] ;
+  fhir:Bundle.entry [
+     fhir:index -1 ;
+     fhir:Bundle.entry.resource [
+       a fhir:Appointment ;
+       fhir:Resource.id [ fhir:value "ExempleMESAppointmentEtablissement" ] ;
+       fhir:Resource.meta [
+         fhir:Meta.profile [
+           fhir:value "https://fhir.monespacesante.fr/ref/agenda/StructureDefinition/mes-appointment" ;
+           fhir:index -1 ;
+           fhir:link <https://fhir.monespacesante.fr/ref/agenda/StructureDefinition/mes-appointment>
+         ]
+       ] ;
+       fhir:Resource.language [ fhir:value "en" ] ;
+       fhir:DomainResource.text [
+         fhir:Narrative.status [ fhir:value "generated" ]
+       ] ;
+       fhir:DomainResource.contained [
+         a fhir:Location ;
+         fhir:index -1 ;
+         fhir:Resource.id [ fhir:value "location1" ] ;
+         fhir:Resource.meta [
+           fhir:Meta.profile [
+             fhir:value "https://fhir.monespacesante.fr/ref/agenda/StructureDefinition/mes-location" ;
+             fhir:index -1 ;
+             fhir:link <https://fhir.monespacesante.fr/ref/agenda/StructureDefinition/mes-location>
+           ]
+         ] ;
+         fhir:Location.identifier [
+           fhir:index -1 ;
+           fhir:Identifier.type [
+             fhir:CodeableConcept.coding [
+               fhir:index -1 ;
+               fhir:Coding.system [ fhir:value "http://interopsante.org/fhir/CodeSystem/fr-location-identifier-type" ] ;
+               fhir:Coding.code [ fhir:value "INTRN" ]
+             ]
+           ] ;
+           fhir:Identifier.system [ fhir:value "http://example.org/sampleappointment-identifier" ] ;
+           fhir:Identifier.value [ fhir:value "123" ]
+         ] ;
+         fhir:Location.name [ fhir:value "Centre de vaccination COVID" ] ;
+         fhir:Location.description [ fhir:value "Centre de vaccination COVID du 11 ème arrondissement" ] ;
+         fhir:Location.telecom [
+           fhir:index -1 ;
+           fhir:ContactPoint.system [ fhir:value "phone" ] ;
+           fhir:ContactPoint.value [ fhir:value "0126789643" ]
+         ] ;
+         fhir:Location.address [
+           fhir:Address.line [
+             fhir:value "12 rue de la petite France" ;
+             fhir:index -1
+           ] ;
+           fhir:Address.city [ fhir:value "Paris" ] ;
+           fhir:Address.postalCode [ fhir:value "75011" ] ;
+           fhir:Address.country [ fhir:value "FRA" ]
+         ]
+       ], [
+         a fhir:Organization ;
+         fhir:index -1 ;
+         fhir:Resource.id [ fhir:value "organization1" ] ;
+         fhir:Resource.meta [
+           fhir:Meta.profile [
+             fhir:value "https://fhir.monespacesante.fr/ref/agenda/StructureDefinition/mes-organization" ;
+             fhir:index -1 ;
+             fhir:link <https://fhir.monespacesante.fr/ref/agenda/StructureDefinition/mes-organization>
+           ]
+         ] ;
+         fhir:Organization.identifier [
+           fhir:index -1 ;
+           fhir:Identifier.type [
+             fhir:CodeableConcept.coding [
+               fhir:index -1 ;
+               fhir:Coding.system [ fhir:value "http://interopsante.org/fhir/CodeSystem/fr-v2-0203" ] ;
+               fhir:Coding.code [ fhir:value "IDNST" ]
+             ]
+           ] ;
+           fhir:Identifier.system [ fhir:value "urn:oid:1.2.250.1.71.4.2.2" ] ;
+           fhir:Identifier.value [ fhir:value "identifiantStructure" ]
+         ] ;
+         fhir:Organization.type [
+           fhir:index -1 ;
+           fhir:CodeableConcept.text [ fhir:value "typeOrganization" ]
+         ] ;
+         fhir:Organization.name [ fhir:value "Hôpital Necker" ]
+       ], [
+         a fhir:HealthcareService ;
+         fhir:index -1 ;
+         fhir:Resource.id [ fhir:value "healthcareService1" ] ;
+         fhir:Resource.meta [
+           fhir:Meta.profile [
+             fhir:value "https://fhir.monespacesante.fr/ref/agenda/StructureDefinition/mes-healthcare-service" ;
+             fhir:index -1 ;
+             fhir:link <https://fhir.monespacesante.fr/ref/agenda/StructureDefinition/mes-healthcare-service>
+           ]
+         ] ;
+         fhir:HealthcareService.identifier [
+           fhir:index -1 ;
+           fhir:Identifier.system [ fhir:value "http://example.org/sampleappointment-identifier" ] ;
+           fhir:Identifier.value [ fhir:value "123" ]
+         ] ;
+         fhir:HealthcareService.providedBy [
+           fhir:Reference.reference [ fhir:value "#organization1" ]
+         ] ;
+         fhir:HealthcareService.name [ fhir:value "Service de Cardiologie" ]
+       ] ;
+       fhir:Appointment.identifier [
+         fhir:index -1 ;
+         fhir:Identifier.system [ fhir:value "http://example.org/sampleappointment-identifier" ] ;
+         fhir:Identifier.value [ fhir:value "123" ]
+       ] ;
+       fhir:Appointment.status [ fhir:value "booked" ] ;
+       fhir:Appointment.start [ fhir:value "2021-09-09T14:30:00+01:00"^^xsd:dateTime ] ;
+       fhir:Appointment.end [ fhir:value "2021-09-09T15:30:00+01:00"^^xsd:dateTime ] ;
+       fhir:Appointment.created [ fhir:value "2021-09-18T23:56:16+01:00"^^xsd:dateTime ] ;
+       fhir:Appointment.participant [
+         fhir:index -1 ;
+         fhir:Appointment.participant.actor [
+           fhir:Reference.reference [ fhir:value "#location1" ]
+         ] ;
+         fhir:Appointment.participant.status [ fhir:value "accepted" ]
+       ], [
+         fhir:index -1 ;
+         fhir:Appointment.participant.actor [
+           fhir:Reference.type [ fhir:value "Patient" ] ;
+           fhir:Reference.identifier [
+             fhir:Identifier.system [ fhir:value "http://example.org/assigning-authority" ] ;
+             fhir:Identifier.value [ fhir:value "12345" ]
+           ]
+         ] ;
+         fhir:Appointment.participant.status [ fhir:value "accepted" ]
+       ], [
+         fhir:index -1 ;
+         fhir:Appointment.participant.actor [
+           fhir:Reference.reference [ fhir:value "#healthcareService1" ]
+         ] ;
+         fhir:Appointment.participant.status [ fhir:value "accepted" ]
+       ]
+     ]
+  ], [
+     fhir:index -1 ;
+     fhir:Bundle.entry.resource [
+       a fhir:Appointment ;
+       fhir:Resource.id [ fhir:value "ExempleMESAppointmentPraticien" ] ;
+       fhir:Resource.meta [
+         fhir:Meta.profile [
+           fhir:value "https://fhir.monespacesante.fr/ref/agenda/StructureDefinition/mes-appointment" ;
+           fhir:index -1 ;
+           fhir:link <https://fhir.monespacesante.fr/ref/agenda/StructureDefinition/mes-appointment>
+         ]
+       ] ;
+       fhir:Resource.language [ fhir:value "en" ] ;
+       fhir:DomainResource.text [
+         fhir:Narrative.status [ fhir:value "generated" ]
+       ] ;
+       fhir:DomainResource.contained [
+         a fhir:Location ;
+         fhir:index -1 ;
+         fhir:Resource.id [ fhir:value "location1" ] ;
+         fhir:Resource.meta [
+           fhir:Meta.profile [
+             fhir:value "https://fhir.monespacesante.fr/ref/agenda/StructureDefinition/mes-location" ;
+             fhir:index -1 ;
+             fhir:link <https://fhir.monespacesante.fr/ref/agenda/StructureDefinition/mes-location>
+           ]
+         ] ;
+         fhir:Location.identifier [
+           fhir:index -1 ;
+           fhir:Identifier.type [
+             fhir:CodeableConcept.coding [
+               fhir:index -1 ;
+               fhir:Coding.system [ fhir:value "http://interopsante.org/fhir/CodeSystem/fr-location-identifier-type" ] ;
+               fhir:Coding.code [ fhir:value "INTRN" ]
+             ]
+           ] ;
+           fhir:Identifier.system [ fhir:value "http://example.org/sampleappointment-identifier" ] ;
+           fhir:Identifier.value [ fhir:value "123" ]
+         ] ;
+         fhir:Location.name [ fhir:value "Cabinet du docteur Careful" ] ;
+         fhir:Location.description [ fhir:value "Cabinet dentaire du docteur Careful" ] ;
+         fhir:Location.telecom [
+           fhir:index -1 ;
+           fhir:ContactPoint.system [ fhir:value "phone" ] ;
+           fhir:ContactPoint.value [ fhir:value "01457868729" ]
+         ] ;
+         fhir:Location.address [
+           fhir:Address.line [
+             fhir:value "12 rue Saint Bernard" ;
+             fhir:index -1
+           ] ;
+           fhir:Address.city [ fhir:value "Paris XV" ] ;
+           fhir:Address.postalCode [ fhir:value "75015" ] ;
+           fhir:Address.country [ fhir:value "FRA" ]
+         ]
+       ], [
+         a fhir:Practitioner ;
+         fhir:index -1 ;
+         fhir:Resource.id [ fhir:value "practitioner1" ] ;
+         fhir:Resource.meta [
+           fhir:Meta.profile [
+             fhir:value "https://fhir.monespacesante.fr/ref/agenda/StructureDefinition/mes-practitioner" ;
+             fhir:index -1 ;
+             fhir:link <https://fhir.monespacesante.fr/ref/agenda/StructureDefinition/mes-practitioner>
+           ]
+         ] ;
+         fhir:Practitioner.identifier [
+           fhir:index -1 ;
+           fhir:Identifier.type [
+             fhir:CodeableConcept.coding [
+               fhir:index -1 ;
+               fhir:Coding.system [ fhir:value "http://interopsante.org/fhir/CodeSystem/fr-v2-0203" ] ;
+               fhir:Coding.code [ fhir:value "IDNPS" ]
+             ]
+           ] ;
+           fhir:Identifier.system [ fhir:value "urn:oid:1.2.250.1.71.4.2.1" ] ;
+           fhir:Identifier.value [ fhir:value "identifiantPractitioner" ]
+         ] ;
+         fhir:Practitioner.name [
+           fhir:index -1 ;
+           fhir:HumanName.text [ fhir:value "Dr Adam Careful" ] ;
+           fhir:HumanName.family [ fhir:value "Careful" ] ;
+           fhir:HumanName.given [
+             fhir:value "Adam" ;
+             fhir:index -1
+           ] ;
+           fhir:HumanName.prefix [
+             fhir:value "DR" ;
+             fhir:index -1
+           ]
+         ]
+       ] ;
+       fhir:Appointment.identifier [
+         fhir:index -1 ;
+         fhir:Identifier.system [ fhir:value "http://example.org/sampleappointment-identifier" ] ;
+         fhir:Identifier.value [ fhir:value "123" ]
+       ] ;
+       fhir:Appointment.status [ fhir:value "booked" ] ;
+       fhir:Appointment.serviceType [
+         fhir:index -1 ;
+         fhir:CodeableConcept.coding [
+           fhir:index -1 ;
+           fhir:Coding.system [ fhir:value "http://terminology.hl7.org/CodeSystem/v3-ActCode" ] ;
+           fhir:Coding.code [ fhir:value "AMB" ]
+         ]
+       ] ;
+       fhir:Appointment.description [ fhir:value "description du rdv" ] ;
+       fhir:Appointment.start [ fhir:value "2024-01-12T14:00:00+01:00"^^xsd:dateTime ] ;
+       fhir:Appointment.end [ fhir:value "2024-01-12T15:00:00+01:00"^^xsd:dateTime ] ;
+       fhir:Appointment.created [ fhir:value "2023-09-18T23:56:16+01:00"^^xsd:dateTime ] ;
+       fhir:Appointment.comment [ fhir:value "mon commentaire" ] ;
+       fhir:Appointment.participant [
+         fhir:index -1 ;
+         fhir:Appointment.participant.actor [
+           fhir:Reference.type [ fhir:value "Patient" ] ;
+           fhir:Reference.identifier [
+             fhir:Identifier.system [ fhir:value "http://example.org/assigning-authority" ] ;
+             fhir:Identifier.value [ fhir:value "12345" ]
+           ]
+         ] ;
+         fhir:Appointment.participant.status [ fhir:value "accepted" ]
+       ], [
+         fhir:index -1 ;
+         fhir:Appointment.participant.actor [
+           fhir:Reference.reference [ fhir:value "#location1" ]
+         ] ;
+         fhir:Appointment.participant.status [ fhir:value "accepted" ]
+       ], [
+         fhir:index -1 ;
+         fhir:Appointment.participant.actor [
+           fhir:Reference.reference [ fhir:value "#practitioner1" ]
+         ] ;
+         fhir:Appointment.participant.status [ fhir:value "accepted" ]
+       ]
+     ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<https://fhir.monespacesante.fr/ref/agenda/Bundle/7ba6f061-8f93-46ca-a57e-5839ae9f4b0d.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

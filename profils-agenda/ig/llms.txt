@@ -1,0 +1,42 @@
+# cnam.fhir.fr.agenda#0.1.0: IG Agenda Mon espace santé(fr)
+
+## Pages
+
+* [Accueil](fr/index.md)
+* [Historique des versions](fr/change-log.md)
+* [Autres Ressources](fr/autres_ressources.md)
+* [Flux de consommation](fr/spec-technique-flux-consommation.md)
+* [Vue d'ensemble](fr/spec-technique-vue-ensemble.md)
+* [Téléchargements et usages](fr/annexe-downloads.md)
+* [Flux d'alimentation](fr/spec-technique-flux-alimentation.md)
+* [Introduction](fr/spec-technique-intro.md)
+* [Informations sur la traduction](fr/translationinfo.md)
+* [Description des flux](fr/spec-fonctionnelle-alimentation.md)
+* [Sécurité](fr/annexe-securite.md)
+* [Résumé des artefacts](fr/artifacts.md)
+* [Introduction](fr/spec-fonctionnelle-intro.md)
+
+## Resources
+
+### ValueSets
+
+* [Statuts de rendez-vous gérés par Mon espace santé](fr/ValueSet-mes-appointment-status.md)
+* [Modes de consultation gérés par Mon espace santé](fr/ValueSet-mes-mode-consultation.md)
+
+### Resource Profiles
+
+* [MESFrAppointment](fr/StructureDefinition-mes-appointment.md)
+* [MESFrHealthcareService](fr/StructureDefinition-mes-healthcare-service.md)
+* [MESFrLocation](fr/StructureDefinition-mes-location.md)
+* [MESFrOrganization](fr/StructureDefinition-mes-organization.md)
+* [MESFrPractitioner](fr/StructureDefinition-mes-practitioner.md)
+
+### ImplementationGuides
+
+* [IG Agenda Mon espace santé](fr/ImplementationGuide-cnam.fhir.fr.agenda.md)
+
+### Examples
+
+* [ExempleMESAppointmentEtablissement (Appointment)](fr/Appointment-ExempleMESAppointmentEtablissement.md)
+* [ExempleMESAppointmentPraticien (Appointment)](fr/Appointment-ExempleMESAppointmentPraticien.md)
+* [7ba6f061-8f93-46ca-a57e-5839ae9f4b0d (Bundle)](fr/Bundle-7ba6f061-8f93-46ca-a57e-5839ae9f4b0d.md)

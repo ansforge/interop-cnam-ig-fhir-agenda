@@ -1,0 +1,516 @@
+<html lang="en">
+  <head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/>
+    <title>IP Review</title>
+    <link rel="stylesheet" href="fhir.css"/>
+  </head>
+  <body>
+    <h1>IP Review</h1>
+    <h2>Unattributed Code Systems</h2>
+    <ul>
+      <li>
+        <a href="ValueSet-TypeCarteVS.html">
+<code>urn:iso:std:iso:3166</code>        </a>
+      </li>
+    </ul>
+    <h2>Copyright Fragment</h2>
+    <p>
+This fragment is available on       <a href="fr/index.html">fr/index.html</a>
+    </p>
+    <div>
+      <p>This publication includes IP covered under the following statements.</p>
+
+      <ul>
+
+        <li>
+This material contains content that is copyright of SNOMED International. Implementers of these specifications must have the appropriate SNOMED CT Affiliate license - for more information contact           <a href="https://www.snomed.org/get-snomed">https://www.snomed.org/get-snomed</a>
+ or           <a href="mailto:info@snomed.org">info@snomed.org</a>
+.          <div id="ipp_1" data-fhir="generated">
+             <button onClick="var t = document.getElementById('ipp_1'); var s = document.getElementById('ipp2_1'); if (s.innerHTML != '') { t.innerHTML = s.innerHTML; s.innerHTML = ''; var a = t.querySelector('a, button'); if (a) a.focus(); }" style="cursor: pointer; border: 1px grey solid; background-color: #fcdcb3; padding: 0 3px; margin: 0; color: black; font: inherit" type="button">Show Usage</button>
+          </div>
+          <div style="display: none" id="ipp2_1">
+
+            <ul>
+
+              <li>
+                <a href="http://hl7.org/fhir/R4/codesystem-snomedct.html">SNOMED Clinical Terms&amp;reg; (SNOMED CT&amp;reg;)</a>
+:                 <a href="StructureDefinition-EyeColor.html">EyeColor</a>
+,                 <a href="ValueSet-EyeColorVS.html">EyeColorVS</a>
+ and                 <a href="ValueSet-MeltingPotVS.html">MeltingPotVS</a>
+              </li>
+
+
+            </ul>
+
+
+          </div>
+        </li>
+
+
+      </ul>
+
+
+    </div>
+    <h2>Copyright and Registered Trademark Uses</h2>
+    <ul>
+      <li>
+
+
+
+
+          IG &copy; 2020+ Agence du Numérique en Santé (ANS) - 2-10 Rue d'Oradour-sur-Glane, 75015 Paris.  
+          Le package cnam.fhir.fr.agenda#0.1.0 est basé sur FHIR 4.0.1.
+          Date de génération : 
+  
+    2026-12-02
+  
+
+          
+          
+            Liens: Table des matières |
+Rapport de QA |
+Historique des versions
+
+ | New Issue
+
+          
+         (        <a href="fr/translationinfo.html">src</a>
+)
+      </li>
+      <li>
+
+
+
+
+          IG &copy; 2020+ Agence du Numérique en Santé (ANS) - 2-10 Rue d'Oradour-sur-Glane, 75015 Paris.  
+          Package cnam.fhir.fr.agenda#0.1.0 based on FHIR 4.0.1.
+          Generated 
+  
+    2026-12-02
+  
+
+          
+          
+            Links: Table of Contents |
+QA Report |
+Historique des versions
+
+ | New Issue
+
+          
+         (        <a href="en/translationinfo.html">src</a>
+)
+      </li>
+      <li>
+  // 647a5a9b-7129-43ba-9d84-c864d1d69131
+if (typeof htColToggle === 'undefined') {
+  window.htColApply = function(k, show) {
+    document.querySelectorAll('[data-col="'+k+'"]').forEach(function(c) { c.style.display = show ? '' : 'none'; });
+    document.querySelectorAll('input[data-col-toggle="'+k+'"]').forEach(function(c) { c.checked = show; });
+  };
+  window.htColToggle = function(cb) {
+    var k = cb.getAttribute('data-col-toggle');
+    try { if (cb.checked) { localStorage.removeItem('ht-col-'+k); } else { localStorage.setItem('ht-col-'+k, 'false'); } } catch (e) { }
+    htColApply(k, cb.checked);
+  };
+}
+document.querySelectorAll('#ctfr-patientMo input[data-col-toggle]').forEach(function(cb) {
+  var k = cb.getAttribute('data-col-toggle');
+  var s = null;
+  try { s = localStorage.getItem('ht-col-'+k); } catch (e) { }
+  if (s === 'false') { htColApply(k, false); }
+});
+ (        <a href="fr/StructureDefinition-fr-patient-mappings.html">src</a>
+)
+      </li>
+      <li>
+IG Agenda Mon espace santé - Local Development build (v0.1.0) built by the FHIR (HL7&reg; FHIR&reg; Standard) Build Tools. See the Directory of published versions (        <a href="translationinfo.html">src</a>
+)
+      </li>
+      <li>
+IG Agenda Mon espace santé - version de développement local (intégration continue v0.1.0) construite par les outils de publication FHIR (HL7&reg; FHIR&reg; Standard). Voir le répertoire des versions publiées (        <a href="fr/translationinfo.html">src</a>
+)
+      </li>
+    </ul>
+    <h2>External References</h2>
+    <table class="grid">
+      <tr>
+        <th>
+          <b>Type</b>
+        </th>
+        <th>
+          <b>Reference</b>
+        </th>
+        <th>
+          <b>Content</b>
+        </th>
+      </tr>
+      <tr>
+        <td>
+          <a href="ValueSet-EyeColorVS.html">web</a>
+        </td>
+        <td>
+          <a href="http://snomed.info/id/405738005">snomed.info</a>
+        </td>
+        <td>
+          <a href="http://snomed.info/id/405738005">405738005</a>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="ValueSet-EyeColorVS.html">web</a>
+        </td>
+        <td>
+          <a href="http://snomed.info/id/371254008">snomed.info</a>
+        </td>
+        <td>
+          <a href="http://snomed.info/id/371254008">371254008</a>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="ValueSet-EyeColorVS.html">web</a>
+        </td>
+        <td>
+          <a href="http://snomed.info/id/54662009">snomed.info</a>
+        </td>
+        <td>
+          <a href="http://snomed.info/id/54662009">54662009</a>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="en/CodeSystem-competence-code-system-testing.html">web</a>
+        </td>
+        <td>
+          <a href="https://www.monespacesante.fr/">www.monespacesante.fr</a>
+        </td>
+        <td>
+
+              <a id="hl7-logo" href="https://www.monespacesante.fr/" data-no-external="true">
+<img src="assets/images/logo-mes.svg" alt="Mon espace santé" height="50"/>          </a>
+
+              <a id="hl7-search-lnk" href="searchform.html" data-no-external="true">
+<img src="assets/images/search.png" alt="Search FHIR"/>          </a>
+
+  
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="en/CodeSystem-competence-code-system-testing.html">web</a>
+        </td>
+        <td>
+          <a href="https://esante.gouv.fr/">esante.gouv.fr</a>
+        </td>
+        <td>
+
+                  <a href="https://esante.gouv.fr/" target="_blank">Site de l'ANS </a>
+
+      
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="en/CodeSystem-competence-code-system-testing.html">web</a>
+        </td>
+        <td>
+          <a href="https://interop.esante.gouv.fr/ig/documentation/">interop.esante.gouv.fr</a>
+        </td>
+        <td>
+
+              <a href="https://interop.esante.gouv.fr/ig/documentation/" target="_blank">Documentation</a>
+
+  
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="en/CodeSystem-competence-code-system-testing.html">web</a>
+        </td>
+        <td>
+          <a href="https://esante.gouv.fr">esante.gouv.fr</a>
+        </td>
+        <td>
+
+
+
+
+          IG &copy; 2020+           <a style="color:var(--footer-hyperlink-text-color)" href="https://esante.gouv.fr">Agence du Numérique en Santé (ANS) - 2-10 Rue d'Oradour-sur-Glane, 75015 Paris</a>
+.  
+          Package cnam.fhir.fr.agenda#0.1.0 based on           <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>
+.
+          Generated 
+            <span title="2026-12-02 13:12:00 +0000">
+    2026-12-02
+  </span>
+
+
+                    <br/>
+
+                    <span style="color: var(--footer-highlight-text-color)">
+
+            Links: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Table of Contents</a> |
+<a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA Report</a> |
+<a style="color: var(--footer-hyperlink-text-color)" href="https://interop.esante.gouv.fr/ig/fhir/agenda/history.html" target="_blank">Historique des versions</a>
+
+ | <a style="color: var(--footer-hyperlink-text-color)" href="https://github.com/ansforge/FIG_ans-ig-sample/issues/new" target="_blank">New Issue</a>
+
+          
+          </span>
+
+        
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="en/CodeSystem-competence-code-system-testing.html">web</a>
+        </td>
+        <td>
+          <a href="https://github.com/ansforge/FIG_ans-ig-sample/issues/new">github.com</a>
+        </td>
+        <td>
+
+            Links:           <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Table of Contents</a>
+ |
+          <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA Report</a>
+ |
+          <a style="color: var(--footer-hyperlink-text-color)" href="https://interop.esante.gouv.fr/ig/fhir/agenda/history.html" target="_blank">Historique des versions</a>
+
+
+ |           <a style="color: var(--footer-hyperlink-text-color)" href="https://github.com/ansforge/FIG_ans-ig-sample/issues/new" target="_blank">New Issue</a>
+
+
+          
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="en/CodeSystem-competence-code-system-testing.html">web</a>
+        </td>
+        <td>
+          <a href="https://www.monespacesante.fr/">www.monespacesante.fr</a>
+        </td>
+        <td>
+
+                        <a rel="nofollow" href="https://www.monespacesante.fr/" title="Mon espace santé (nouvelle fenêtre)" target="_blank">
+
+                <img src="assets/images/logo-mes.svg" alt="Mon espace santé" width="106" loading="lazy" height="66"/>
+              
+          </a>
+
+            
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="en/ValueSet-EyeColorVS.html">web</a>
+        </td>
+        <td>
+          <a href="http://snomed.info/id/405738005">snomed.info</a>
+        </td>
+        <td>
+&nbsp;&nbsp;          <a href="http://snomed.info/id/405738005">405738005</a>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="en/ValueSet-EyeColorVS.html">web</a>
+        </td>
+        <td>
+          <a href="http://snomed.info/id/371254008">snomed.info</a>
+        </td>
+        <td>
+&nbsp;&nbsp;          <a href="http://snomed.info/id/371254008">371254008</a>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="en/ValueSet-EyeColorVS.html">web</a>
+        </td>
+        <td>
+          <a href="http://snomed.info/id/54662009">snomed.info</a>
+        </td>
+        <td>
+&nbsp;&nbsp;          <a href="http://snomed.info/id/54662009">54662009</a>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="en/annexe-downloads.html">web</a>
+        </td>
+        <td>
+          <a href="https://github.com/nmdp-bioinformatics/igloader">github.com</a>
+        </td>
+        <td>
+          <a name="l434">​</a>
+Pour cela, il suffit de télécharger le           <a href="package.tgz">package.tgz</a>
+ et l'importer dans un serveur, par exemple sur hapi en suivant ce           <a href="https://github.com/nmdp-bioinformatics/igloader">script python</a>
+ open source.
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="en/annexe-downloads.html">web</a>
+        </td>
+        <td>
+          <a href="https://interop.esante.gouv.fr/ig/documentation/valider_res.html">interop.esante.gouv.fr</a>
+        </td>
+        <td>
+Pour plus d'information sur la validation des instances de ressource contre un profil issu de cette spécification, consulter la documentation de l'opération           <a href="https://www.hl7.org/fhir/resource-operation-validate.html">$validate</a>
+ et la           <a href="https://interop.esante.gouv.fr/ig/documentation/valider_res.html">documentation de l'ANS</a>
+.
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="en/autres_ressources.html">web</a>
+        </td>
+        <td>
+          <a href="https://esante.gouv.fr/">esante.gouv.fr</a>
+        </td>
+        <td>
+          <a href="https://esante.gouv.fr/">Site de l'ANS</a>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="en/change-log.html">web</a>
+        </td>
+        <td>
+          <a href="https://interop.esante.gouv.fr/ig/fhir/xxx">interop.esante.gouv.fr</a>
+        </td>
+        <td>
+URL :           <a href="https://interop.esante.gouv.fr/ig/fhir/xxx">https://interop.esante.gouv.fr/ig/fhir/xxx</a>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="en/change-log.html">web</a>
+        </td>
+        <td>
+          <a href="https://github.com/ansforge/xxx/milestone/10?closed=1">github.com</a>
+        </td>
+        <td>
+          <a href="https://github.com/ansforge/xxx/milestone/10?closed=1">Modifications apportées dans cette release</a>
+ :
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="en/change-log.html">web</a>
+        </td>
+        <td>
+          <a href="https://github.com/ansforge/xxx/issues/numéro d'issue">https://github.com/ansforge/xxx/issues/numéro d'issue</a>
+        </td>
+        <td>
+[narratif] modification xxx           <a href="https://github.com/ansforge/xxx/issues/numéro d'issue">numéro d'issue</a>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="en/searchform.html">web</a>
+        </td>
+        <td>
+          <a href="https://www.monespacesante.fr/">www.monespacesante.fr</a>
+        </td>
+        <td>
+
+            <a id="hl7-logo" href="https://www.monespacesante.fr/" data-no-external="true">
+<img src="assets/images/logo-mes.svg" alt="Mon espace santé" height="50"></img>          </a>
+
+
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="fr/CodeSystem-competence-code-system-testing.html">web</a>
+        </td>
+        <td>
+          <a href="https://esante.gouv.fr">esante.gouv.fr</a>
+        </td>
+        <td>
+
+
+
+
+          IG &copy; 2020+           <a style="color:var(--footer-hyperlink-text-color)" href="https://esante.gouv.fr">Agence du Numérique en Santé (ANS) - 2-10 Rue d'Oradour-sur-Glane, 75015 Paris</a>
+.  
+          Le package cnam.fhir.fr.agenda#0.1.0 est basé sur           <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>
+.
+          Date de génération : 
+            <span title="2026-12-02 13:12:00 +0000">
+    2026-12-02
+  </span>
+
+
+                    <br/>
+
+                    <span style="color: var(--footer-highlight-text-color)">
+
+            Liens: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Table des matières</a> |
+<a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">Rapport de QA</a> |
+<a style="color: var(--footer-hyperlink-text-color)" href="https://interop.esante.gouv.fr/ig/fhir/agenda/history.html" target="_blank">Historique des versions</a>
+
+ | <a style="color: var(--footer-hyperlink-text-color)" href="https://github.com/ansforge/FIG_ans-ig-sample/issues/new" target="_blank">New Issue</a>
+
+          
+          </span>
+
+        
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="fr/CodeSystem-competence-code-system-testing.html">web</a>
+        </td>
+        <td>
+          <a href="https://github.com/ansforge/FIG_ans-ig-sample/issues/new">github.com</a>
+        </td>
+        <td>
+
+            Liens:           <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Table des matières</a>
+ |
+          <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">Rapport de QA</a>
+ |
+          <a style="color: var(--footer-hyperlink-text-color)" href="https://interop.esante.gouv.fr/ig/fhir/agenda/history.html" target="_blank">Historique des versions</a>
+
+
+ |           <a style="color: var(--footer-hyperlink-text-color)" href="https://github.com/ansforge/FIG_ans-ig-sample/issues/new" target="_blank">New Issue</a>
+
+
+          
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="fr/annexe-downloads.html">web</a>
+        </td>
+        <td>
+          <a href="https://github.com/nmdp-bioinformatics/igloader">github.com</a>
+        </td>
+        <td>
+          <a name="l428">​</a>
+Pour cela, il suffit de télécharger le           <a href="package.tgz">package.tgz</a>
+ et l'importer dans un serveur, par exemple sur hapi en suivant ce           <a href="https://github.com/nmdp-bioinformatics/igloader">script python</a>
+ open source.
+        </td>
+      </tr>
+    </table>
+    <h2>Internal Images</h2>
+    <table class="grid">
+      <tr>
+        <td>
+../assets/images/fra.svg          <br/>
+          <img src="../assets/images/fra.svg" alt="../assets/images/fra.svg" width="600px" height="auto"/>
+        </td>
+      </tr>
+      <tr>
+        <td>
+tree-filter.png          <br/>
+          <img src="tree-filter.png" alt="tree-filter.png" width="600px" height="auto"/>
+        </td>
+      </tr>
+    </table>
+  </body>
+</html>

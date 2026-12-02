@@ -1,0 +1,20 @@
+{
+  "url" : "https://interop.esante.gouv.fr/ig/fhir/agenda/ImplementationGuide/cnam.fhir.fr.agenda",
+  "name" : "AgendaMES",
+  "title" : "IG Agenda Mon espace santé",
+  "description" : "Guide d'implémentation FHIR de l'agenda (rendez-vous et évènements de santé) dans Mon espace santé, à destination de la CNAM.",
+  "status" : "draft",
+  "package-id" : "cnam.fhir.fr.agenda",
+  "ig-ver" : "0.1.0",
+  "date" : "Wed, 02 Dec, 2026 13:12:47 +0000",
+  "dateISO8601" : "2026-12-02T13:12:47+00:00",
+  "errs" : 5,
+  "warnings" : 197,
+  "hints" : 11,
+  "broken-links" : 6,
+  "suppressed-hints" : 83,
+  "suppressed-warnings" : 0,
+  "version" : "4.0.1",
+  "tool" : "6.0.0-snapshot1 (3)",
+  "maxMemory" : 927655648
+}

@@ -1,0 +1,26 @@
+{
+  "codeSystems" : [{
+    "url" : "https://fhir.monespacesante.fr/ref/agenda/ValueSet/mes-appointment-status",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "MESAppointmentStatusVS",
+    "title" : "Statuts de rendez-vous gérés par Mon espace santé",
+    "description" : "Sous-ensemble des valeurs de la nomenclature AppointmentStatus gérées par Mon espace santé.",
+    "systems" : ["http://hl7.org/fhir/appointmentstatus"],
+    "uses" : {
+    },
+    "StructureDefinition-mes-appointment.html" : "MESFrAppointment"
+  },
+  {
+    "url" : "https://fhir.monespacesante.fr/ref/agenda/ValueSet/mes-mode-consultation",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "MESModeConsultationVS",
+    "title" : "Modes de consultation gérés par Mon espace santé",
+    "description" : "Sous-ensemble de la nomenclature ActEncounterCode gérés par Mon espace santé : consultation au cabinet (AMB), à domicile (HH) ou téléconsultation (VR). Un créneau peut porter une combinaison de ces valeurs.",
+    "systems" : ["http://terminology.hl7.org/CodeSystem/v3-ActCode"],
+    "uses" : {
+    },
+    "StructureDefinition-mes-appointment.html" : "MESFrAppointment"
+  }]
+}

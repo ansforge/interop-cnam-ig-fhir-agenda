@@ -1,0 +1,149 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<https://fhir.monespacesante.fr/ref/agenda/Appointment/ExempleMESAppointmentEtablissement> a fhir:Appointment ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "ExempleMESAppointmentEtablissement"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "https://fhir.monespacesante.fr/ref/agenda/StructureDefinition/mes-appointment" ;
+       fhir:index 0 ;
+       fhir:link <https://fhir.monespacesante.fr/ref/agenda/StructureDefinition/mes-appointment>
+     ]
+  ] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><div xml:lang=\"fr\" lang=\"fr\"><hr/><p><b>French</b></p><hr/><p class=\"res-header-id\"><b>Narratif généré : RendezVous ExempleMESAppointmentEtablissement</b></p><a name=\"ExempleMESAppointmentEtablissement\"> </a><a name=\"hcExempleMESAppointmentEtablissement\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profil: <a href=\"StructureDefinition-mes-appointment.html\">MESFrAppointment</a></p></div><p><b>identifier</b>: <code>http://example.org/sampleappointment-identifier</code>/123</p><p><b>status</b>: Booked</p><p><b>start</b>: 2021-09-09 14:30:00+0100</p><p><b>end</b>: 2021-09-09 15:30:00+0100</p><p><b>created</b>: 2021-09-18 23:56:16+0100</p><blockquote><p><b>participant</b></p><p><b>actor</b>: <a href=\"#hcExempleMESAppointmentEtablissement/location1\">Centre de vaccination COVID (Identifiant interne: 123)</a></p><p><b>status</b>: Accepted</p></blockquote><blockquote><p><b>participant</b></p><p><b>actor</b>: Identifier: <code>http://example.org/assigning-authority</code>/12345</p><p><b>status</b>: Accepted</p></blockquote><blockquote><p><b>participant</b></p><p><b>actor</b>: <a href=\"#hcExempleMESAppointmentEtablissement/healthcareService1\">Service de Cardiologie by Hôpital Necker (typeOrganization) (Identification nationale de structure définie par l’ASIP-SANTE dans le CI_SIS: identifiantStructure) (http://example.org/sampleappointment-identifier#123)</a></p><p><b>status</b>: Accepted</p></blockquote><hr/><blockquote><p class=\"res-header-id\"><b>Narratif généré : Localisation #location1</b></p><a name=\"ExempleMESAppointmentEtablissement/location1\"> </a><a name=\"hcExempleMESAppointmentEtablissement/location1\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profil: <a href=\"StructureDefinition-mes-location.html\">MESFrLocation</a></p></div><p style=\"border: 1px #661aff solid; background-color: #e6e6ff; padding: 10px;\">Centre de vaccination COVID (Identifiant interne: 123)</p><hr/><table class=\"grid\"><tr><td style=\"background-color: #f3f5da\" title=\"Additional details about the location that could be displayed as further information to identify it\">Description:</td><td colspan=\"3\">Centre de vaccination COVID du 11 ème arrondissement</td></tr><tr><td style=\"background-color: #f3f5da\" title=\"Physical location\">Address:</td><td colspan=\"3\">12 rue de la petite France Paris 75011 FRA </td></tr><tr><td style=\"background-color: #f3f5da\" title=\"Ways to make contact with the location\">Coordonnées</td><td colspan=\"3\">ph: 0126789643</td></tr></table></blockquote><hr/><blockquote><p class=\"res-header-id\"><b>Narratif généré : Organisation #organization1</b></p><a name=\"ExempleMESAppointmentEtablissement/organization1\"> </a><a name=\"hcExempleMESAppointmentEtablissement/organization1\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profil: <a href=\"StructureDefinition-mes-organization.html\">MESFrOrganization</a></p></div><p style=\"border: 1px #661aff solid; background-color: #e6e6ff; padding: 10px;\">Hôpital Necker (typeOrganization) (Identification nationale de structure définie par l’ASIP-SANTE dans le CI_SIS: identifiantStructure)</p><hr/><table class=\"grid\"><tr><td style=\"background-color: #f3f5da\" title=\"The kind(s) of organization that this is\">Type:</td><td colspan=\"3\"><span title=\"Codes :\">typeOrganization</span></td></tr></table></blockquote><hr/><blockquote><p class=\"res-header-id\"><b>Narratif généré : ServiceDeSanté #healthcareService1</b></p><a name=\"ExempleMESAppointmentEtablissement/healthcareService1\"> </a><a name=\"hcExempleMESAppointmentEtablissement/healthcareService1\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profil: <a href=\"StructureDefinition-mes-healthcare-service.html\">MESFrHealthcareService</a></p></div><p style=\"border: 1px #661aff solid; background-color: #e6e6ff; padding: 10px;\">Service de Cardiologie by Hôpital Necker (typeOrganization) (Identification nationale de structure définie par l’ASIP-SANTE dans le CI_SIS: identifiantStructure) (http://example.org/sampleappointment-identifier#123)</p><hr/><table class=\"grid\"><tr><td style=\"background-color: #f3f5da\" title=\"The organization that provides this service\">Provided By:</td><td colspan=\"3\"><a href=\"#hcExempleMESAppointmentEtablissement/organization1\">Hôpital Necker (typeOrganization) (Identification nationale de structure définie par l’ASIP-SANTE dans le CI_SIS: identifiantStructure)</a></td></tr></table></blockquote></div><div xml:lang=\"en\" lang=\"en\"><hr/><p><b>English</b></p><hr/><p class=\"res-header-id\"><b>Generated Narrative: Appointment ExempleMESAppointmentEtablissement</b></p><a name=\"en-ExempleMESAppointmentEtablissement\"> </a><a name=\"en-hcExempleMESAppointmentEtablissement\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-mes-appointment.html\">MESFrAppointment</a></p></div><p><b>identifier</b>: <code>http://example.org/sampleappointment-identifier</code>/123</p><p><b>status</b>: Booked</p><p><b>start</b>: 2021-09-09 14:30:00+0100</p><p><b>end</b>: 2021-09-09 15:30:00+0100</p><p><b>created</b>: 2021-09-18 23:56:16+0100</p><blockquote><p><b>participant</b></p><p><b>actor</b>: <a href=\"#en-hcExempleMESAppointmentEtablissement/location1\">Centre de vaccination COVID (Identifiant interne: 123)</a></p><p><b>status</b>: Accepted</p></blockquote><blockquote><p><b>participant</b></p><p><b>actor</b>: Identifier: <code>http://example.org/assigning-authority</code>/12345</p><p><b>status</b>: Accepted</p></blockquote><blockquote><p><b>participant</b></p><p><b>actor</b>: <a href=\"#en-hcExempleMESAppointmentEtablissement/healthcareService1\">Service de Cardiologie by Hôpital Necker (typeOrganization) (Identification nationale de structure définie par l’ASIP-SANTE dans le CI_SIS: identifiantStructure) (http://example.org/sampleappointment-identifier#123)</a></p><p><b>status</b>: Accepted</p></blockquote><hr/><blockquote><p class=\"res-header-id\"><b>Generated Narrative: Location #location1</b></p><a name=\"en-ExempleMESAppointmentEtablissement/location1\"> </a><a name=\"en-hcExempleMESAppointmentEtablissement/location1\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-mes-location.html\">MESFrLocation</a></p></div><p style=\"border: 1px #661aff solid; background-color: #e6e6ff; padding: 10px;\">Centre de vaccination COVID (Identifiant interne: 123)</p><hr/><table class=\"grid\"><tr><td style=\"background-color: #f3f5da\" title=\"Additional details about the location that could be displayed as further information to identify it\">Description:</td><td colspan=\"3\">Centre de vaccination COVID du 11 ème arrondissement</td></tr><tr><td style=\"background-color: #f3f5da\" title=\"Physical location\">Address:</td><td colspan=\"3\">12 rue de la petite France Paris 75011 FRA </td></tr><tr><td style=\"background-color: #f3f5da\" title=\"Ways to make contact with the location\">Contact Detail</td><td colspan=\"3\">ph: 0126789643</td></tr></table></blockquote><hr/><blockquote><p class=\"res-header-id\"><b>Generated Narrative: Organization #organization1</b></p><a name=\"en-ExempleMESAppointmentEtablissement/organization1\"> </a><a name=\"en-hcExempleMESAppointmentEtablissement/organization1\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-mes-organization.html\">MESFrOrganization</a></p></div><p style=\"border: 1px #661aff solid; background-color: #e6e6ff; padding: 10px;\">Hôpital Necker (typeOrganization) (Identification nationale de structure définie par l’ASIP-SANTE dans le CI_SIS: identifiantStructure)</p><hr/><table class=\"grid\"><tr><td style=\"background-color: #f3f5da\" title=\"The kind(s) of organization that this is\">Type:</td><td colspan=\"3\"><span title=\"Codes:\">typeOrganization</span></td></tr></table></blockquote><hr/><blockquote><p class=\"res-header-id\"><b>Generated Narrative: HealthcareService #healthcareService1</b></p><a name=\"en-ExempleMESAppointmentEtablissement/healthcareService1\"> </a><a name=\"en-hcExempleMESAppointmentEtablissement/healthcareService1\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-mes-healthcare-service.html\">MESFrHealthcareService</a></p></div><p style=\"border: 1px #661aff solid; background-color: #e6e6ff; padding: 10px;\">Service de Cardiologie by Hôpital Necker (typeOrganization) (Identification nationale de structure définie par l’ASIP-SANTE dans le CI_SIS: identifiantStructure) (http://example.org/sampleappointment-identifier#123)</p><hr/><table class=\"grid\"><tr><td style=\"background-color: #f3f5da\" title=\"The organization that provides this service\">Provided By:</td><td colspan=\"3\"><a href=\"#en-hcExempleMESAppointmentEtablissement/organization1\">Hôpital Necker (typeOrganization) (Identification nationale de structure définie par l’ASIP-SANTE dans le CI_SIS: identifiantStructure)</a></td></tr></table></blockquote></div></div>"
+  ] ;
+  fhir:DomainResource.contained [
+     a fhir:Location ;
+     fhir:index 0 ;
+     fhir:Resource.id [ fhir:value "location1" ] ;
+     fhir:Resource.meta [
+       fhir:Meta.profile [
+         fhir:value "https://fhir.monespacesante.fr/ref/agenda/StructureDefinition/mes-location" ;
+         fhir:index 0 ;
+         fhir:link <https://fhir.monespacesante.fr/ref/agenda/StructureDefinition/mes-location>
+       ]
+     ] ;
+     fhir:Location.identifier [
+       fhir:index 0 ;
+       fhir:Identifier.type [
+         fhir:CodeableConcept.coding [
+           fhir:index 0 ;
+           fhir:Coding.system [ fhir:value "http://interopsante.org/fhir/CodeSystem/fr-location-identifier-type" ] ;
+           fhir:Coding.code [ fhir:value "INTRN" ]
+         ]
+       ] ;
+       fhir:Identifier.system [ fhir:value "http://example.org/sampleappointment-identifier" ] ;
+       fhir:Identifier.value [ fhir:value "123" ]
+     ] ;
+     fhir:Location.name [ fhir:value "Centre de vaccination COVID" ] ;
+     fhir:Location.description [ fhir:value "Centre de vaccination COVID du 11 ème arrondissement" ] ;
+     fhir:Location.telecom [
+       fhir:index 0 ;
+       fhir:ContactPoint.system [ fhir:value "phone" ] ;
+       fhir:ContactPoint.value [ fhir:value "0126789643" ]
+     ] ;
+     fhir:Location.address [
+       fhir:Address.line [
+         fhir:value "12 rue de la petite France" ;
+         fhir:index 0
+       ] ;
+       fhir:Address.city [ fhir:value "Paris" ] ;
+       fhir:Address.postalCode [ fhir:value "75011" ] ;
+       fhir:Address.country [ fhir:value "FRA" ]
+     ]
+  ], [
+     a fhir:Organization ;
+     fhir:index 1 ;
+     fhir:Resource.id [ fhir:value "organization1" ] ;
+     fhir:Resource.meta [
+       fhir:Meta.profile [
+         fhir:value "https://fhir.monespacesante.fr/ref/agenda/StructureDefinition/mes-organization" ;
+         fhir:index 0 ;
+         fhir:link <https://fhir.monespacesante.fr/ref/agenda/StructureDefinition/mes-organization>
+       ]
+     ] ;
+     fhir:Organization.identifier [
+       fhir:index 0 ;
+       fhir:Identifier.type [
+         fhir:CodeableConcept.coding [
+           fhir:index 0 ;
+           fhir:Coding.system [ fhir:value "http://interopsante.org/fhir/CodeSystem/fr-v2-0203" ] ;
+           fhir:Coding.code [ fhir:value "IDNST" ]
+         ]
+       ] ;
+       fhir:Identifier.system [ fhir:value "urn:oid:1.2.250.1.71.4.2.2" ] ;
+       fhir:Identifier.value [ fhir:value "identifiantStructure" ]
+     ] ;
+     fhir:Organization.type [
+       fhir:index 0 ;
+       fhir:CodeableConcept.text [ fhir:value "typeOrganization" ]
+     ] ;
+     fhir:Organization.name [ fhir:value "Hôpital Necker" ]
+  ], [
+     a fhir:HealthcareService ;
+     fhir:index 2 ;
+     fhir:Resource.id [ fhir:value "healthcareService1" ] ;
+     fhir:Resource.meta [
+       fhir:Meta.profile [
+         fhir:value "https://fhir.monespacesante.fr/ref/agenda/StructureDefinition/mes-healthcare-service" ;
+         fhir:index 0 ;
+         fhir:link <https://fhir.monespacesante.fr/ref/agenda/StructureDefinition/mes-healthcare-service>
+       ]
+     ] ;
+     fhir:HealthcareService.identifier [
+       fhir:index 0 ;
+       fhir:Identifier.system [ fhir:value "http://example.org/sampleappointment-identifier" ] ;
+       fhir:Identifier.value [ fhir:value "123" ]
+     ] ;
+     fhir:HealthcareService.providedBy [
+       fhir:Reference.reference [ fhir:value "#organization1" ]
+     ] ;
+     fhir:HealthcareService.name [ fhir:value "Service de Cardiologie" ]
+  ] ;
+  fhir:Appointment.identifier [
+     fhir:index 0 ;
+     fhir:Identifier.system [ fhir:value "http://example.org/sampleappointment-identifier" ] ;
+     fhir:Identifier.value [ fhir:value "123" ]
+  ] ;
+  fhir:Appointment.status [ fhir:value "booked"] ;
+  fhir:Appointment.start [ fhir:value "2021-09-09T14:30:00+01:00"^^xsd:dateTime] ;
+  fhir:Appointment.end [ fhir:value "2021-09-09T15:30:00+01:00"^^xsd:dateTime] ;
+  fhir:Appointment.created [ fhir:value "2021-09-18T23:56:16+01:00"^^xsd:dateTime] ;
+  fhir:Appointment.participant [
+     fhir:index 0 ;
+     fhir:Appointment.participant.actor [
+       fhir:Reference.reference [ fhir:value "#location1" ]
+     ] ;
+     fhir:Appointment.participant.status [ fhir:value "accepted" ]
+  ], [
+     fhir:index 1 ;
+     fhir:Appointment.participant.actor [
+       fhir:Reference.type [ fhir:value "Patient" ] ;
+       fhir:Reference.identifier [
+         fhir:Identifier.system [ fhir:value "http://example.org/assigning-authority" ] ;
+         fhir:Identifier.value [ fhir:value "12345" ]
+       ]
+     ] ;
+     fhir:Appointment.participant.status [ fhir:value "accepted" ]
+  ], [
+     fhir:index 2 ;
+     fhir:Appointment.participant.actor [
+       fhir:Reference.reference [ fhir:value "#healthcareService1" ]
+     ] ;
+     fhir:Appointment.participant.status [ fhir:value "accepted" ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<https://fhir.monespacesante.fr/ref/agenda/Appointment/ExempleMESAppointmentEtablissement.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

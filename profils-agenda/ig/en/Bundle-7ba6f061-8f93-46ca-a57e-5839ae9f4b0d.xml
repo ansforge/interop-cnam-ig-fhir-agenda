@@ -1,0 +1,232 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Bundle xmlns="http://hl7.org/fhir">
+  <id value="7ba6f061-8f93-46ca-a57e-5839ae9f4b0d"/>
+  <meta>
+    <lastUpdated value="2022-10-27T14:35:10.859+02:00"/>
+  </meta>
+  <language value="en"/>
+  <type value="searchset"/>
+  <link>
+    <relation value="self"/>
+    <url value="https://api-agenda-backend-intnext.apps.cne2opsin1clu01.cnam-ens.atos.net/fhir/Appointment?date=gt2000-09-04&amp;date=lt2050-09-12&amp;subject.identifier=idpe-sara-01"/>
+  </link>
+  <entry>
+    <resource>
+      <Appointment>
+        <id value="ExempleMESAppointmentEtablissement"/>
+        <meta>
+          <profile value="https://fhir.monespacesante.fr/ref/agenda/StructureDefinition/mes-appointment"/>
+        </meta>
+        <language value="en"/>
+        <text>
+          <status value="generated"/>
+        </text>
+        <contained>
+          <Location>
+            <id value="location1"/>
+            <meta>
+              <profile value="https://fhir.monespacesante.fr/ref/agenda/StructureDefinition/mes-location"/>
+            </meta>
+            <identifier>
+              <type>
+                <coding>
+                  <system value="http://interopsante.org/fhir/CodeSystem/fr-location-identifier-type"/>
+                  <code value="INTRN"/>
+                </coding>
+              </type>
+              <system value="http://example.org/sampleappointment-identifier"/>
+              <value value="123"/>
+            </identifier>
+            <name value="Centre de vaccination COVID"/>
+            <description value="Centre de vaccination COVID du 11 ème arrondissement"/>
+            <telecom>
+              <system value="phone"/>
+              <value value="0126789643"/>
+            </telecom>
+            <address>
+              <line value="12 rue de la petite France"/>
+              <city value="Paris"/>
+              <postalCode value="75011"/>
+              <country value="FRA"/>
+            </address>
+          </Location>
+        </contained>
+        <contained>
+          <Organization>
+            <id value="organization1"/>
+            <meta>
+              <profile value="https://fhir.monespacesante.fr/ref/agenda/StructureDefinition/mes-organization"/>
+            </meta>
+            <identifier>
+              <type>
+                <coding>
+                  <system value="http://interopsante.org/fhir/CodeSystem/fr-v2-0203"/>
+                  <code value="IDNST"/>
+                </coding>
+              </type>
+              <system value="urn:oid:1.2.250.1.71.4.2.2"/>
+              <value value="identifiantStructure"/>
+            </identifier>
+            <type>
+              <text value="typeOrganization"/>
+            </type>
+            <name value="Hôpital Necker"/>
+          </Organization>
+        </contained>
+        <contained>
+          <HealthcareService>
+            <id value="healthcareService1"/>
+            <meta>
+              <profile value="https://fhir.monespacesante.fr/ref/agenda/StructureDefinition/mes-healthcare-service"/>
+            </meta>
+            <identifier>
+              <system value="http://example.org/sampleappointment-identifier"/>
+              <value value="123"/>
+            </identifier>
+            <providedBy>
+              <reference value="#organization1"/>
+            </providedBy>
+            <name value="Service de Cardiologie"/>
+          </HealthcareService>
+        </contained>
+        <identifier>
+          <system value="http://example.org/sampleappointment-identifier"/>
+          <value value="123"/>
+        </identifier>
+        <status value="booked"/>
+        <start value="2021-09-09T14:30:00+01:00"/>
+        <end value="2021-09-09T15:30:00+01:00"/>
+        <created value="2021-09-18T23:56:16+01:00"/>
+        <participant>
+          <actor>
+            <reference value="#location1"/>
+          </actor>
+          <status value="accepted"/>
+        </participant>
+        <participant>
+          <actor>
+            <type value="Patient"/>
+            <identifier>
+              <system value="http://example.org/assigning-authority"/>
+              <value value="12345"/>
+            </identifier>
+          </actor>
+          <status value="accepted"/>
+        </participant>
+        <participant>
+          <actor>
+            <reference value="#healthcareService1"/>
+          </actor>
+          <status value="accepted"/>
+        </participant>
+      </Appointment>
+    </resource>
+  </entry>
+  <entry>
+    <resource>
+      <Appointment>
+        <id value="ExempleMESAppointmentPraticien"/>
+        <meta>
+          <profile value="https://fhir.monespacesante.fr/ref/agenda/StructureDefinition/mes-appointment"/>
+        </meta>
+        <language value="en"/>
+        <text>
+          <status value="generated"/>
+        </text>
+        <contained>
+          <Location>
+            <id value="location1"/>
+            <meta>
+              <profile value="https://fhir.monespacesante.fr/ref/agenda/StructureDefinition/mes-location"/>
+            </meta>
+            <identifier>
+              <type>
+                <coding>
+                  <system value="http://interopsante.org/fhir/CodeSystem/fr-location-identifier-type"/>
+                  <code value="INTRN"/>
+                </coding>
+              </type>
+              <system value="http://example.org/sampleappointment-identifier"/>
+              <value value="123"/>
+            </identifier>
+            <name value="Cabinet du docteur Careful"/>
+            <description value="Cabinet dentaire du docteur Careful"/>
+            <telecom>
+              <system value="phone"/>
+              <value value="01457868729"/>
+            </telecom>
+            <address>
+              <line value="12 rue Saint Bernard"/>
+              <city value="Paris XV"/>
+              <postalCode value="75015"/>
+              <country value="FRA"/>
+            </address>
+          </Location>
+        </contained>
+        <contained>
+          <Practitioner>
+            <id value="practitioner1"/>
+            <meta>
+              <profile value="https://fhir.monespacesante.fr/ref/agenda/StructureDefinition/mes-practitioner"/>
+            </meta>
+            <identifier>
+              <type>
+                <coding>
+                  <system value="http://interopsante.org/fhir/CodeSystem/fr-v2-0203"/>
+                  <code value="IDNPS"/>
+                </coding>
+              </type>
+              <system value="urn:oid:1.2.250.1.71.4.2.1"/>
+              <value value="identifiantPractitioner"/>
+            </identifier>
+            <name>
+              <text value="Dr Adam Careful"/>
+              <family value="Careful"/>
+              <given value="Adam"/>
+              <prefix value="DR"/>
+            </name>
+          </Practitioner>
+        </contained>
+        <identifier>
+          <system value="http://example.org/sampleappointment-identifier"/>
+          <value value="123"/>
+        </identifier>
+        <status value="booked"/>
+        <serviceType>
+          <coding>
+            <system value="http://terminology.hl7.org/CodeSystem/v3-ActCode"/>
+            <code value="AMB"/>
+          </coding>
+        </serviceType>
+        <description value="description du rdv"/>
+        <start value="2024-01-12T14:00:00+01:00"/>
+        <end value="2024-01-12T15:00:00+01:00"/>
+        <created value="2023-09-18T23:56:16+01:00"/>
+        <comment value="mon commentaire"/>
+        <participant>
+          <actor>
+            <type value="Patient"/>
+            <identifier>
+              <system value="http://example.org/assigning-authority"/>
+              <value value="12345"/>
+            </identifier>
+          </actor>
+          <status value="accepted"/>
+        </participant>
+        <participant>
+          <actor>
+            <reference value="#location1"/>
+          </actor>
+          <status value="accepted"/>
+        </participant>
+        <participant>
+          <actor>
+            <reference value="#practitioner1"/>
+          </actor>
+          <status value="accepted"/>
+        </participant>
+      </Appointment>
+    </resource>
+  </entry>
+</Bundle>

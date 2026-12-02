@@ -1,0 +1,56 @@
+[{
+  "id" : "cnam.fhir.fr.agenda",
+  "type" : "ImplementationGuide",
+  "url" : "https://fhir.monespacesante.fr/ref/agenda/ImplementationGuide/cnam.fhir.fr.agenda",
+  "version" : "0.1.0",
+  "name" : "AgendaMES"
+},
+{
+  "id" : "mes-appointment",
+  "type" : "StructureDefinition",
+  "url" : "https://fhir.monespacesante.fr/ref/agenda/StructureDefinition/mes-appointment",
+  "version" : "0.1.0",
+  "name" : "MESFrAppointment"
+},
+{
+  "id" : "mes-healthcare-service",
+  "type" : "StructureDefinition",
+  "url" : "https://fhir.monespacesante.fr/ref/agenda/StructureDefinition/mes-healthcare-service",
+  "version" : "0.1.0",
+  "name" : "MESFrHealthcareService"
+},
+{
+  "id" : "mes-location",
+  "type" : "StructureDefinition",
+  "url" : "https://fhir.monespacesante.fr/ref/agenda/StructureDefinition/mes-location",
+  "version" : "0.1.0",
+  "name" : "MESFrLocation"
+},
+{
+  "id" : "mes-organization",
+  "type" : "StructureDefinition",
+  "url" : "https://fhir.monespacesante.fr/ref/agenda/StructureDefinition/mes-organization",
+  "version" : "0.1.0",
+  "name" : "MESFrOrganization"
+},
+{
+  "id" : "mes-practitioner",
+  "type" : "StructureDefinition",
+  "url" : "https://fhir.monespacesante.fr/ref/agenda/StructureDefinition/mes-practitioner",
+  "version" : "0.1.0",
+  "name" : "MESFrPractitioner"
+},
+{
+  "id" : "mes-appointment-status",
+  "type" : "ValueSet",
+  "url" : "https://fhir.monespacesante.fr/ref/agenda/ValueSet/mes-appointment-status",
+  "version" : "0.1.0",
+  "name" : "MESAppointmentStatusVS"
+},
+{
+  "id" : "mes-mode-consultation",
+  "type" : "ValueSet",
+  "url" : "https://fhir.monespacesante.fr/ref/agenda/ValueSet/mes-mode-consultation",
+  "version" : "0.1.0",
+  "name" : "MESModeConsultationVS"
+}]

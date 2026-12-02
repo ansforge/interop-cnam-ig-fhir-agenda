@@ -1,0 +1,406 @@
+{
+  "resourceType" : "Bundle",
+  "id" : "b43d37b9-bd5b-4166-9b97-424604e75864",
+  "meta" : {
+    "lastUpdated" : "2026-12-02T13:54:29.758+00:00"
+  },
+  "type" : "collection",
+  "entry" : [{
+    "fullUrl" : "https://fhir.monespacesante.fr/ref/agenda/ValueSet/mes-appointment-status",
+    "resource" : {
+      "resourceType" : "ValueSet",
+      "text" : {
+        "status" : "generated",
+        "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\" data-fhir=\"generated\"><p class=\"res-header-id\"/><p style=\"border: black 1px dotted; background-color: #EEEEEE; padding: 8px; margin-bottom: 8px\">Expansion effectuée en interne basée sur <a href=\"http://hl7.org/fhir/R4/codesystem-appointmentstatus.html\">codesystem AppointmentStatus v4.0.1 (CodeSystem)</a><span class=\"copy-text-inline\"><button data-clipboard-text=\"http://hl7.org/fhir/appointmentstatus|4.0.1\" title=\"Cliquer pour copier l'URL\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></p><p>Ce jeu de valeur (ValueSet) contient 5 concepts</p><table class=\"codes\" data-fhir=\"generated\"><tr><td><b>Système</b></td><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Affichage (fr)</b></td><td><b>Définition</b></td><td><b>JSON</b></td><td><b>XML</b></td></tr><tr><td><a name=\"x-http://hl7.org/fhir/appointmentstatus-booked\"> </a><code>http://hl7.org/fhir/appointmentstatus</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"http://hl7.org/fhir/R4/codesystem-appointmentstatus.html#appointmentstatus-booked\">booked</a></td><td/><td><div><p>All participant(s) have been considered and the appointment is confirmed to go ahead at the date/times specified.</p>\n</div></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;http://hl7.org/fhir/appointmentstatus&quot;, &quot;version&quot;: &quot;4.0.1&quot;, &quot;code&quot;: &quot;booked&quot;}\" title=\"Cliquer pour copier en tant que Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;http://hl7.org/fhir/appointmentstatus&quot;/&gt;&lt;version value=&quot;4.0.1&quot;/&gt;&lt;code value=&quot;booked&quot;/&gt;&lt;/coding&gt;\" title=\"Cliquer pour copier en tant que Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-http://hl7.org/fhir/appointmentstatus-fulfilled\"> </a><code>http://hl7.org/fhir/appointmentstatus</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"http://hl7.org/fhir/R4/codesystem-appointmentstatus.html#appointmentstatus-fulfilled\">fulfilled</a></td><td/><td><div><p>The planning stages of the appointment are now complete, the encounter resource will exist and will track further status changes. Note that an encounter may exist before the appointment status is fulfilled for many reasons.</p>\n</div></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;http://hl7.org/fhir/appointmentstatus&quot;, &quot;version&quot;: &quot;4.0.1&quot;, &quot;code&quot;: &quot;fulfilled&quot;}\" title=\"Cliquer pour copier en tant que Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;http://hl7.org/fhir/appointmentstatus&quot;/&gt;&lt;version value=&quot;4.0.1&quot;/&gt;&lt;code value=&quot;fulfilled&quot;/&gt;&lt;/coding&gt;\" title=\"Cliquer pour copier en tant que Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-http://hl7.org/fhir/appointmentstatus-noshow\"> </a><code>http://hl7.org/fhir/appointmentstatus</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"http://hl7.org/fhir/R4/codesystem-appointmentstatus.html#appointmentstatus-noshow\">noshow</a></td><td/><td><div><p>Some or all of the participant(s) have not/did not appear for the appointment (usually the patient).</p>\n</div></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;http://hl7.org/fhir/appointmentstatus&quot;, &quot;version&quot;: &quot;4.0.1&quot;, &quot;code&quot;: &quot;noshow&quot;}\" title=\"Cliquer pour copier en tant que Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;http://hl7.org/fhir/appointmentstatus&quot;/&gt;&lt;version value=&quot;4.0.1&quot;/&gt;&lt;code value=&quot;noshow&quot;/&gt;&lt;/coding&gt;\" title=\"Cliquer pour copier en tant que Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-http://hl7.org/fhir/appointmentstatus-cancelled\"> </a><code>http://hl7.org/fhir/appointmentstatus</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"http://hl7.org/fhir/R4/codesystem-appointmentstatus.html#appointmentstatus-cancelled\">cancelled</a></td><td/><td><div><p>The appointment has been cancelled.</p>\n</div></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;http://hl7.org/fhir/appointmentstatus&quot;, &quot;version&quot;: &quot;4.0.1&quot;, &quot;code&quot;: &quot;cancelled&quot;}\" title=\"Cliquer pour copier en tant que Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;http://hl7.org/fhir/appointmentstatus&quot;/&gt;&lt;version value=&quot;4.0.1&quot;/&gt;&lt;code value=&quot;cancelled&quot;/&gt;&lt;/coding&gt;\" title=\"Cliquer pour copier en tant que Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-http://hl7.org/fhir/appointmentstatus-entered-in-error\"> </a><code>http://hl7.org/fhir/appointmentstatus</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"http://hl7.org/fhir/R4/codesystem-appointmentstatus.html#appointmentstatus-entered-in-error\">entered-in-error</a></td><td/><td><div><p>This instance should not have been part of this patient's medical record.</p>\n</div></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;http://hl7.org/fhir/appointmentstatus&quot;, &quot;version&quot;: &quot;4.0.1&quot;, &quot;code&quot;: &quot;entered-in-error&quot;}\" title=\"Cliquer pour copier en tant que Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;http://hl7.org/fhir/appointmentstatus&quot;/&gt;&lt;version value=&quot;4.0.1&quot;/&gt;&lt;code value=&quot;entered-in-error&quot;/&gt;&lt;/coding&gt;\" title=\"Cliquer pour copier en tant que Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr></table></div>"
+      },
+      "url" : "https://fhir.monespacesante.fr/ref/agenda/ValueSet/mes-appointment-status",
+      "version" : "0.1.0",
+      "name" : "MESAppointmentStatusVS",
+      "title" : "Statuts de rendez-vous gérés par Mon espace santé",
+      "status" : "draft",
+      "date" : "2026-12-02T13:54:29+00:00",
+      "jurisdiction" : [{
+        "coding" : [{
+          "system" : "urn:iso:std:iso:3166",
+          "code" : "FR",
+          "display" : "France (la)"
+        }]
+      }],
+      "expansion" : {
+        "identifier" : "urn:uuid:0f2792a7-19ad-4b78-bf9a-73d3f742d654",
+        "timestamp" : "2026-12-02T13:55:12+00:00",
+        "total" : 5,
+        "offset" : 0,
+        "parameter" : [{
+          "name" : "displayLanguage",
+          "valueCode" : "fr"
+        },
+        {
+          "name" : "count",
+          "valueInteger" : 1000
+        },
+        {
+          "name" : "offset",
+          "valueInteger" : 0
+        },
+        {
+          "name" : "excludeNested",
+          "valueBoolean" : false
+        },
+        {
+          "name" : "used-codesystem",
+          "valueUri" : "http://hl7.org/fhir/appointmentstatus|4.0.1"
+        }],
+        "contains" : [{
+          "system" : "http://hl7.org/fhir/appointmentstatus",
+          "code" : "booked"
+        },
+        {
+          "system" : "http://hl7.org/fhir/appointmentstatus",
+          "code" : "fulfilled"
+        },
+        {
+          "system" : "http://hl7.org/fhir/appointmentstatus",
+          "code" : "noshow"
+        },
+        {
+          "system" : "http://hl7.org/fhir/appointmentstatus",
+          "code" : "cancelled"
+        },
+        {
+          "system" : "http://hl7.org/fhir/appointmentstatus",
+          "code" : "entered-in-error"
+        }]
+      }
+    }
+  },
+  {
+    "fullUrl" : "https://fhir.monespacesante.fr/ref/agenda/ValueSet/mes-appointment-status",
+    "resource" : {
+      "resourceType" : "ValueSet",
+      "text" : {
+        "status" : "generated",
+        "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\" data-fhir=\"generated\"><p class=\"res-header-id\"/><p style=\"border: black 1px dotted; background-color: #EEEEEE; padding: 8px; margin-bottom: 8px\">Expansion effectuée en interne basée sur <a href=\"http://hl7.org/fhir/R4/codesystem-appointmentstatus.html\">codesystem AppointmentStatus v4.0.1 (CodeSystem)</a><span class=\"copy-text-inline\"><button data-clipboard-text=\"http://hl7.org/fhir/appointmentstatus|4.0.1\" title=\"Cliquer pour copier l'URL\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></p><p>Ce jeu de valeur (ValueSet) contient 5 concepts</p><table class=\"codes\" data-fhir=\"generated\"><tr><td><b>Système</b></td><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Affichage (fr)</b></td><td><b>Définition</b></td><td><b>JSON</b></td><td><b>XML</b></td></tr><tr><td><a name=\"x-http://hl7.org/fhir/appointmentstatus-booked\"> </a><code>http://hl7.org/fhir/appointmentstatus</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"http://hl7.org/fhir/R4/codesystem-appointmentstatus.html#appointmentstatus-booked\">booked</a></td><td/><td><div><p>All participant(s) have been considered and the appointment is confirmed to go ahead at the date/times specified.</p>\n</div></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;http://hl7.org/fhir/appointmentstatus&quot;, &quot;version&quot;: &quot;4.0.1&quot;, &quot;code&quot;: &quot;booked&quot;}\" title=\"Cliquer pour copier en tant que Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;http://hl7.org/fhir/appointmentstatus&quot;/&gt;&lt;version value=&quot;4.0.1&quot;/&gt;&lt;code value=&quot;booked&quot;/&gt;&lt;/coding&gt;\" title=\"Cliquer pour copier en tant que Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-http://hl7.org/fhir/appointmentstatus-fulfilled\"> </a><code>http://hl7.org/fhir/appointmentstatus</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"http://hl7.org/fhir/R4/codesystem-appointmentstatus.html#appointmentstatus-fulfilled\">fulfilled</a></td><td/><td><div><p>The planning stages of the appointment are now complete, the encounter resource will exist and will track further status changes. Note that an encounter may exist before the appointment status is fulfilled for many reasons.</p>\n</div></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;http://hl7.org/fhir/appointmentstatus&quot;, &quot;version&quot;: &quot;4.0.1&quot;, &quot;code&quot;: &quot;fulfilled&quot;}\" title=\"Cliquer pour copier en tant que Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;http://hl7.org/fhir/appointmentstatus&quot;/&gt;&lt;version value=&quot;4.0.1&quot;/&gt;&lt;code value=&quot;fulfilled&quot;/&gt;&lt;/coding&gt;\" title=\"Cliquer pour copier en tant que Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-http://hl7.org/fhir/appointmentstatus-noshow\"> </a><code>http://hl7.org/fhir/appointmentstatus</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"http://hl7.org/fhir/R4/codesystem-appointmentstatus.html#appointmentstatus-noshow\">noshow</a></td><td/><td><div><p>Some or all of the participant(s) have not/did not appear for the appointment (usually the patient).</p>\n</div></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;http://hl7.org/fhir/appointmentstatus&quot;, &quot;version&quot;: &quot;4.0.1&quot;, &quot;code&quot;: &quot;noshow&quot;}\" title=\"Cliquer pour copier en tant que Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;http://hl7.org/fhir/appointmentstatus&quot;/&gt;&lt;version value=&quot;4.0.1&quot;/&gt;&lt;code value=&quot;noshow&quot;/&gt;&lt;/coding&gt;\" title=\"Cliquer pour copier en tant que Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-http://hl7.org/fhir/appointmentstatus-cancelled\"> </a><code>http://hl7.org/fhir/appointmentstatus</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"http://hl7.org/fhir/R4/codesystem-appointmentstatus.html#appointmentstatus-cancelled\">cancelled</a></td><td/><td><div><p>The appointment has been cancelled.</p>\n</div></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;http://hl7.org/fhir/appointmentstatus&quot;, &quot;version&quot;: &quot;4.0.1&quot;, &quot;code&quot;: &quot;cancelled&quot;}\" title=\"Cliquer pour copier en tant que Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;http://hl7.org/fhir/appointmentstatus&quot;/&gt;&lt;version value=&quot;4.0.1&quot;/&gt;&lt;code value=&quot;cancelled&quot;/&gt;&lt;/coding&gt;\" title=\"Cliquer pour copier en tant que Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-http://hl7.org/fhir/appointmentstatus-entered-in-error\"> </a><code>http://hl7.org/fhir/appointmentstatus</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"http://hl7.org/fhir/R4/codesystem-appointmentstatus.html#appointmentstatus-entered-in-error\">entered-in-error</a></td><td/><td><div><p>This instance should not have been part of this patient's medical record.</p>\n</div></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;http://hl7.org/fhir/appointmentstatus&quot;, &quot;version&quot;: &quot;4.0.1&quot;, &quot;code&quot;: &quot;entered-in-error&quot;}\" title=\"Cliquer pour copier en tant que Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;http://hl7.org/fhir/appointmentstatus&quot;/&gt;&lt;version value=&quot;4.0.1&quot;/&gt;&lt;code value=&quot;entered-in-error&quot;/&gt;&lt;/coding&gt;\" title=\"Cliquer pour copier en tant que Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr></table></div>"
+      },
+      "url" : "https://fhir.monespacesante.fr/ref/agenda/ValueSet/mes-appointment-status",
+      "version" : "0.1.0",
+      "name" : "MESAppointmentStatusVS",
+      "title" : "Statuts de rendez-vous gérés par Mon espace santé",
+      "status" : "draft",
+      "date" : "2026-12-02T13:54:29+00:00",
+      "jurisdiction" : [{
+        "coding" : [{
+          "system" : "urn:iso:std:iso:3166",
+          "code" : "FR",
+          "display" : "France (la)"
+        }]
+      }],
+      "expansion" : {
+        "identifier" : "urn:uuid:0f2792a7-19ad-4b78-bf9a-73d3f742d654",
+        "timestamp" : "2026-12-02T13:55:12+00:00",
+        "total" : 5,
+        "offset" : 0,
+        "parameter" : [{
+          "name" : "displayLanguage",
+          "valueCode" : "fr"
+        },
+        {
+          "name" : "count",
+          "valueInteger" : 1000
+        },
+        {
+          "name" : "offset",
+          "valueInteger" : 0
+        },
+        {
+          "name" : "excludeNested",
+          "valueBoolean" : false
+        },
+        {
+          "name" : "used-codesystem",
+          "valueUri" : "http://hl7.org/fhir/appointmentstatus|4.0.1"
+        }],
+        "contains" : [{
+          "system" : "http://hl7.org/fhir/appointmentstatus",
+          "code" : "booked"
+        },
+        {
+          "system" : "http://hl7.org/fhir/appointmentstatus",
+          "code" : "fulfilled"
+        },
+        {
+          "system" : "http://hl7.org/fhir/appointmentstatus",
+          "code" : "noshow"
+        },
+        {
+          "system" : "http://hl7.org/fhir/appointmentstatus",
+          "code" : "cancelled"
+        },
+        {
+          "system" : "http://hl7.org/fhir/appointmentstatus",
+          "code" : "entered-in-error"
+        }]
+      }
+    }
+  },
+  {
+    "fullUrl" : "https://fhir.monespacesante.fr/ref/agenda/ValueSet/mes-appointment-status",
+    "resource" : {
+      "resourceType" : "ValueSet",
+      "text" : {
+        "status" : "generated",
+        "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\" data-fhir=\"generated\"><p class=\"res-header-id\"/><p style=\"border: black 1px dotted; background-color: #EEEEEE; padding: 8px; margin-bottom: 8px\">Expansion performed internally based on <a href=\"http://hl7.org/fhir/R4/codesystem-appointmentstatus.html\">codesystem AppointmentStatus v4.0.1 (CodeSystem)</a><span class=\"copy-text-inline\"><button data-clipboard-text=\"http://hl7.org/fhir/appointmentstatus|4.0.1\" title=\"Click to Copy URL\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></p><p>This value set contains 5 concepts</p><table class=\"codes\" data-fhir=\"generated\"><tr><td><b>System</b></td><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display (en)</b></td><td><b>Definition</b></td><td><b>JSON</b></td><td><b>XML</b></td></tr><tr><td><a name=\"x-http://hl7.org/fhir/appointmentstatus-booked\"> </a><code>http://hl7.org/fhir/appointmentstatus</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"http://hl7.org/fhir/R4/codesystem-appointmentstatus.html#appointmentstatus-booked\">booked</a></td><td>Booked</td><td><div><p>All participant(s) have been considered and the appointment is confirmed to go ahead at the date/times specified.</p>\n</div></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;http://hl7.org/fhir/appointmentstatus&quot;, &quot;version&quot;: &quot;4.0.1&quot;, &quot;code&quot;: &quot;booked&quot;, &quot;display&quot;: &quot;Booked&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;http://hl7.org/fhir/appointmentstatus&quot;/&gt;&lt;version value=&quot;4.0.1&quot;/&gt;&lt;code value=&quot;booked&quot;/&gt;&lt;display value=&quot;Booked&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-http://hl7.org/fhir/appointmentstatus-fulfilled\"> </a><code>http://hl7.org/fhir/appointmentstatus</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"http://hl7.org/fhir/R4/codesystem-appointmentstatus.html#appointmentstatus-fulfilled\">fulfilled</a></td><td>Fulfilled</td><td><div><p>The planning stages of the appointment are now complete, the encounter resource will exist and will track further status changes. Note that an encounter may exist before the appointment status is fulfilled for many reasons.</p>\n</div></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;http://hl7.org/fhir/appointmentstatus&quot;, &quot;version&quot;: &quot;4.0.1&quot;, &quot;code&quot;: &quot;fulfilled&quot;, &quot;display&quot;: &quot;Fulfilled&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;http://hl7.org/fhir/appointmentstatus&quot;/&gt;&lt;version value=&quot;4.0.1&quot;/&gt;&lt;code value=&quot;fulfilled&quot;/&gt;&lt;display value=&quot;Fulfilled&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-http://hl7.org/fhir/appointmentstatus-noshow\"> </a><code>http://hl7.org/fhir/appointmentstatus</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"http://hl7.org/fhir/R4/codesystem-appointmentstatus.html#appointmentstatus-noshow\">noshow</a></td><td>No Show</td><td><div><p>Some or all of the participant(s) have not/did not appear for the appointment (usually the patient).</p>\n</div></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;http://hl7.org/fhir/appointmentstatus&quot;, &quot;version&quot;: &quot;4.0.1&quot;, &quot;code&quot;: &quot;noshow&quot;, &quot;display&quot;: &quot;No Show&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;http://hl7.org/fhir/appointmentstatus&quot;/&gt;&lt;version value=&quot;4.0.1&quot;/&gt;&lt;code value=&quot;noshow&quot;/&gt;&lt;display value=&quot;No Show&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-http://hl7.org/fhir/appointmentstatus-cancelled\"> </a><code>http://hl7.org/fhir/appointmentstatus</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"http://hl7.org/fhir/R4/codesystem-appointmentstatus.html#appointmentstatus-cancelled\">cancelled</a></td><td>Cancelled</td><td><div><p>The appointment has been cancelled.</p>\n</div></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;http://hl7.org/fhir/appointmentstatus&quot;, &quot;version&quot;: &quot;4.0.1&quot;, &quot;code&quot;: &quot;cancelled&quot;, &quot;display&quot;: &quot;Cancelled&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;http://hl7.org/fhir/appointmentstatus&quot;/&gt;&lt;version value=&quot;4.0.1&quot;/&gt;&lt;code value=&quot;cancelled&quot;/&gt;&lt;display value=&quot;Cancelled&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-http://hl7.org/fhir/appointmentstatus-entered-in-error\"> </a><code>http://hl7.org/fhir/appointmentstatus</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"http://hl7.org/fhir/R4/codesystem-appointmentstatus.html#appointmentstatus-entered-in-error\">entered-in-error</a></td><td>Entered in error</td><td><div><p>This instance should not have been part of this patient's medical record.</p>\n</div></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;http://hl7.org/fhir/appointmentstatus&quot;, &quot;version&quot;: &quot;4.0.1&quot;, &quot;code&quot;: &quot;entered-in-error&quot;, &quot;display&quot;: &quot;Entered in error&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;http://hl7.org/fhir/appointmentstatus&quot;/&gt;&lt;version value=&quot;4.0.1&quot;/&gt;&lt;code value=&quot;entered-in-error&quot;/&gt;&lt;display value=&quot;Entered in error&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr></table></div>"
+      },
+      "url" : "https://fhir.monespacesante.fr/ref/agenda/ValueSet/mes-appointment-status",
+      "version" : "0.1.0",
+      "name" : "MESAppointmentStatusVS",
+      "title" : "Statuts de rendez-vous gérés par Mon espace santé",
+      "status" : "draft",
+      "date" : "2026-12-02T13:54:29+00:00",
+      "jurisdiction" : [{
+        "coding" : [{
+          "system" : "urn:iso:std:iso:3166",
+          "code" : "FR",
+          "display" : "France (la)"
+        }]
+      }],
+      "expansion" : {
+        "identifier" : "urn:uuid:f8fdbdc5-0c46-44a9-bb9b-ea15b04fe338",
+        "timestamp" : "2026-12-02T13:55:12+00:00",
+        "total" : 5,
+        "offset" : 0,
+        "parameter" : [{
+          "name" : "displayLanguage",
+          "valueCode" : "en"
+        },
+        {
+          "name" : "count",
+          "valueInteger" : 1000
+        },
+        {
+          "name" : "offset",
+          "valueInteger" : 0
+        },
+        {
+          "name" : "excludeNested",
+          "valueBoolean" : false
+        },
+        {
+          "name" : "used-codesystem",
+          "valueUri" : "http://hl7.org/fhir/appointmentstatus|4.0.1"
+        }],
+        "contains" : [{
+          "system" : "http://hl7.org/fhir/appointmentstatus",
+          "code" : "booked",
+          "display" : "Booked"
+        },
+        {
+          "system" : "http://hl7.org/fhir/appointmentstatus",
+          "code" : "fulfilled",
+          "display" : "Fulfilled"
+        },
+        {
+          "system" : "http://hl7.org/fhir/appointmentstatus",
+          "code" : "noshow",
+          "display" : "No Show"
+        },
+        {
+          "system" : "http://hl7.org/fhir/appointmentstatus",
+          "code" : "cancelled",
+          "display" : "Cancelled"
+        },
+        {
+          "system" : "http://hl7.org/fhir/appointmentstatus",
+          "code" : "entered-in-error",
+          "display" : "Entered in error"
+        }]
+      }
+    }
+  },
+  {
+    "fullUrl" : "https://fhir.monespacesante.fr/ref/agenda/ValueSet/mes-mode-consultation",
+    "resource" : {
+      "resourceType" : "ValueSet",
+      "text" : {
+        "status" : "generated",
+        "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\" data-fhir=\"generated\"><p class=\"res-header-id\"/><p style=\"border: black 1px dotted; background-color: #EEEEEE; padding: 8px; margin-bottom: 8px\">Expansion effectuée en interne basée sur <a href=\"http://terminology.hl7.org/7.5.0/CodeSystem-v3-ActCode.html\">codesystem ActCode v11.0.0 (CodeSystem)</a><span class=\"copy-text-inline\"><button data-clipboard-text=\"http://terminology.hl7.org/CodeSystem/v3-ActCode|11.0.0\" title=\"Cliquer pour copier l'URL\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></p><p>Ce jeu de valeur (ValueSet) contient 3 concepts</p><table class=\"codes\" data-fhir=\"generated\"><tr><td><b>Système</b></td><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Affichage (fr)</b></td><td><b>Définition</b></td><td><b>JSON</b></td><td><b>XML</b></td></tr><tr><td><a name=\"x-http://terminology.hl7.org/CodeSystem/v3-ActCode-AMB\"> </a><code>http://terminology.hl7.org/CodeSystem/v3-ActCode</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"http://terminology.hl7.org/7.5.0/CodeSystem-v3-ActCode.html#v3-ActCode-AMB\">AMB</a></td><td/><td><div><p>A comprehensive term for health care provided in a healthcare facility (e.g. a practitioneraTMs office, clinic setting, or hospital) on a nonresident basis. The term ambulatory usually implies that the patient has come to the location and is not assigned to a bed. Sometimes referred to as an outpatient encounter.</p>\n</div></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;http://terminology.hl7.org/CodeSystem/v3-ActCode&quot;, &quot;version&quot;: &quot;11.0.0&quot;, &quot;code&quot;: &quot;AMB&quot;}\" title=\"Cliquer pour copier en tant que Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;http://terminology.hl7.org/CodeSystem/v3-ActCode&quot;/&gt;&lt;version value=&quot;11.0.0&quot;/&gt;&lt;code value=&quot;AMB&quot;/&gt;&lt;/coding&gt;\" title=\"Cliquer pour copier en tant que Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-http://terminology.hl7.org/CodeSystem/v3-ActCode-HH\"> </a><code>http://terminology.hl7.org/CodeSystem/v3-ActCode</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"http://terminology.hl7.org/7.5.0/CodeSystem-v3-ActCode.html#v3-ActCode-HH\">HH</a></td><td/><td><div><p>Healthcare encounter that takes place in the residence of the patient or a designee</p>\n</div></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;http://terminology.hl7.org/CodeSystem/v3-ActCode&quot;, &quot;version&quot;: &quot;11.0.0&quot;, &quot;code&quot;: &quot;HH&quot;}\" title=\"Cliquer pour copier en tant que Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;http://terminology.hl7.org/CodeSystem/v3-ActCode&quot;/&gt;&lt;version value=&quot;11.0.0&quot;/&gt;&lt;code value=&quot;HH&quot;/&gt;&lt;/coding&gt;\" title=\"Cliquer pour copier en tant que Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-http://terminology.hl7.org/CodeSystem/v3-ActCode-VR\"> </a><code>http://terminology.hl7.org/CodeSystem/v3-ActCode</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"http://terminology.hl7.org/7.5.0/CodeSystem-v3-ActCode.html#v3-ActCode-VR\">VR</a></td><td/><td><div><p>A patient encounter where the patient and the practitioner(s) are not in the same physical location. Examples include telephone conference, email exchange, robotic surgery, and televideo conference.</p>\n</div></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;http://terminology.hl7.org/CodeSystem/v3-ActCode&quot;, &quot;version&quot;: &quot;11.0.0&quot;, &quot;code&quot;: &quot;VR&quot;}\" title=\"Cliquer pour copier en tant que Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;http://terminology.hl7.org/CodeSystem/v3-ActCode&quot;/&gt;&lt;version value=&quot;11.0.0&quot;/&gt;&lt;code value=&quot;VR&quot;/&gt;&lt;/coding&gt;\" title=\"Cliquer pour copier en tant que Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr></table></div>"
+      },
+      "url" : "https://fhir.monespacesante.fr/ref/agenda/ValueSet/mes-mode-consultation",
+      "version" : "0.1.0",
+      "name" : "MESModeConsultationVS",
+      "title" : "Modes de consultation gérés par Mon espace santé",
+      "status" : "draft",
+      "date" : "2026-12-02T13:54:29+00:00",
+      "jurisdiction" : [{
+        "coding" : [{
+          "system" : "urn:iso:std:iso:3166",
+          "code" : "FR",
+          "display" : "France (la)"
+        }]
+      }],
+      "expansion" : {
+        "identifier" : "urn:uuid:1f4ca77e-2000-4ba8-9f59-92d983647c73",
+        "timestamp" : "2026-12-02T13:55:12+00:00",
+        "total" : 3,
+        "offset" : 0,
+        "parameter" : [{
+          "name" : "displayLanguage",
+          "valueCode" : "fr"
+        },
+        {
+          "name" : "count",
+          "valueInteger" : 1000
+        },
+        {
+          "name" : "offset",
+          "valueInteger" : 0
+        },
+        {
+          "name" : "excludeNested",
+          "valueBoolean" : false
+        },
+        {
+          "name" : "used-codesystem",
+          "valueUri" : "http://terminology.hl7.org/CodeSystem/v3-ActCode|11.0.0"
+        }],
+        "contains" : [{
+          "system" : "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+          "code" : "AMB"
+        },
+        {
+          "system" : "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+          "code" : "HH"
+        },
+        {
+          "system" : "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+          "code" : "VR"
+        }]
+      }
+    }
+  },
+  {
+    "fullUrl" : "https://fhir.monespacesante.fr/ref/agenda/ValueSet/mes-mode-consultation",
+    "resource" : {
+      "resourceType" : "ValueSet",
+      "text" : {
+        "status" : "generated",
+        "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\" data-fhir=\"generated\"><p class=\"res-header-id\"/><p style=\"border: black 1px dotted; background-color: #EEEEEE; padding: 8px; margin-bottom: 8px\">Expansion effectuée en interne basée sur <a href=\"http://terminology.hl7.org/7.5.0/CodeSystem-v3-ActCode.html\">codesystem ActCode v11.0.0 (CodeSystem)</a><span class=\"copy-text-inline\"><button data-clipboard-text=\"http://terminology.hl7.org/CodeSystem/v3-ActCode|11.0.0\" title=\"Cliquer pour copier l'URL\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></p><p>Ce jeu de valeur (ValueSet) contient 3 concepts</p><table class=\"codes\" data-fhir=\"generated\"><tr><td><b>Système</b></td><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Affichage (fr)</b></td><td><b>Définition</b></td><td><b>JSON</b></td><td><b>XML</b></td></tr><tr><td><a name=\"x-http://terminology.hl7.org/CodeSystem/v3-ActCode-AMB\"> </a><code>http://terminology.hl7.org/CodeSystem/v3-ActCode</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"http://terminology.hl7.org/7.5.0/CodeSystem-v3-ActCode.html#v3-ActCode-AMB\">AMB</a></td><td/><td><div><p>A comprehensive term for health care provided in a healthcare facility (e.g. a practitioneraTMs office, clinic setting, or hospital) on a nonresident basis. The term ambulatory usually implies that the patient has come to the location and is not assigned to a bed. Sometimes referred to as an outpatient encounter.</p>\n</div></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;http://terminology.hl7.org/CodeSystem/v3-ActCode&quot;, &quot;version&quot;: &quot;11.0.0&quot;, &quot;code&quot;: &quot;AMB&quot;}\" title=\"Cliquer pour copier en tant que Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;http://terminology.hl7.org/CodeSystem/v3-ActCode&quot;/&gt;&lt;version value=&quot;11.0.0&quot;/&gt;&lt;code value=&quot;AMB&quot;/&gt;&lt;/coding&gt;\" title=\"Cliquer pour copier en tant que Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-http://terminology.hl7.org/CodeSystem/v3-ActCode-HH\"> </a><code>http://terminology.hl7.org/CodeSystem/v3-ActCode</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"http://terminology.hl7.org/7.5.0/CodeSystem-v3-ActCode.html#v3-ActCode-HH\">HH</a></td><td/><td><div><p>Healthcare encounter that takes place in the residence of the patient or a designee</p>\n</div></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;http://terminology.hl7.org/CodeSystem/v3-ActCode&quot;, &quot;version&quot;: &quot;11.0.0&quot;, &quot;code&quot;: &quot;HH&quot;}\" title=\"Cliquer pour copier en tant que Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;http://terminology.hl7.org/CodeSystem/v3-ActCode&quot;/&gt;&lt;version value=&quot;11.0.0&quot;/&gt;&lt;code value=&quot;HH&quot;/&gt;&lt;/coding&gt;\" title=\"Cliquer pour copier en tant que Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-http://terminology.hl7.org/CodeSystem/v3-ActCode-VR\"> </a><code>http://terminology.hl7.org/CodeSystem/v3-ActCode</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"http://terminology.hl7.org/7.5.0/CodeSystem-v3-ActCode.html#v3-ActCode-VR\">VR</a></td><td/><td><div><p>A patient encounter where the patient and the practitioner(s) are not in the same physical location. Examples include telephone conference, email exchange, robotic surgery, and televideo conference.</p>\n</div></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;http://terminology.hl7.org/CodeSystem/v3-ActCode&quot;, &quot;version&quot;: &quot;11.0.0&quot;, &quot;code&quot;: &quot;VR&quot;}\" title=\"Cliquer pour copier en tant que Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;http://terminology.hl7.org/CodeSystem/v3-ActCode&quot;/&gt;&lt;version value=&quot;11.0.0&quot;/&gt;&lt;code value=&quot;VR&quot;/&gt;&lt;/coding&gt;\" title=\"Cliquer pour copier en tant que Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr></table></div>"
+      },
+      "url" : "https://fhir.monespacesante.fr/ref/agenda/ValueSet/mes-mode-consultation",
+      "version" : "0.1.0",
+      "name" : "MESModeConsultationVS",
+      "title" : "Modes de consultation gérés par Mon espace santé",
+      "status" : "draft",
+      "date" : "2026-12-02T13:54:29+00:00",
+      "jurisdiction" : [{
+        "coding" : [{
+          "system" : "urn:iso:std:iso:3166",
+          "code" : "FR",
+          "display" : "France (la)"
+        }]
+      }],
+      "expansion" : {
+        "identifier" : "urn:uuid:1f4ca77e-2000-4ba8-9f59-92d983647c73",
+        "timestamp" : "2026-12-02T13:55:12+00:00",
+        "total" : 3,
+        "offset" : 0,
+        "parameter" : [{
+          "name" : "displayLanguage",
+          "valueCode" : "fr"
+        },
+        {
+          "name" : "count",
+          "valueInteger" : 1000
+        },
+        {
+          "name" : "offset",
+          "valueInteger" : 0
+        },
+        {
+          "name" : "excludeNested",
+          "valueBoolean" : false
+        },
+        {
+          "name" : "used-codesystem",
+          "valueUri" : "http://terminology.hl7.org/CodeSystem/v3-ActCode|11.0.0"
+        }],
+        "contains" : [{
+          "system" : "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+          "code" : "AMB"
+        },
+        {
+          "system" : "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+          "code" : "HH"
+        },
+        {
+          "system" : "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+          "code" : "VR"
+        }]
+      }
+    }
+  },
+  {
+    "fullUrl" : "https://fhir.monespacesante.fr/ref/agenda/ValueSet/mes-mode-consultation",
+    "resource" : {
+      "resourceType" : "ValueSet",
+      "text" : {
+        "status" : "generated",
+        "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\" data-fhir=\"generated\"><p class=\"res-header-id\"/><p style=\"border: black 1px dotted; background-color: #EEEEEE; padding: 8px; margin-bottom: 8px\">Expansion performed internally based on <a href=\"http://terminology.hl7.org/7.5.0/CodeSystem-v3-ActCode.html\">codesystem ActCode v11.0.0 (CodeSystem)</a><span class=\"copy-text-inline\"><button data-clipboard-text=\"http://terminology.hl7.org/CodeSystem/v3-ActCode|11.0.0\" title=\"Click to Copy URL\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></p><p>This value set contains 3 concepts</p><table class=\"codes\" data-fhir=\"generated\"><tr><td><b>System</b></td><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display (en)</b></td><td><b>Definition</b></td><td><b>JSON</b></td><td><b>XML</b></td></tr><tr><td><a name=\"x-http://terminology.hl7.org/CodeSystem/v3-ActCode-AMB\"> </a><code>http://terminology.hl7.org/CodeSystem/v3-ActCode</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"http://terminology.hl7.org/7.5.0/CodeSystem-v3-ActCode.html#v3-ActCode-AMB\">AMB</a></td><td>ambulatory</td><td><div><p>A comprehensive term for health care provided in a healthcare facility (e.g. a practitioneraTMs office, clinic setting, or hospital) on a nonresident basis. The term ambulatory usually implies that the patient has come to the location and is not assigned to a bed. Sometimes referred to as an outpatient encounter.</p>\n</div></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;http://terminology.hl7.org/CodeSystem/v3-ActCode&quot;, &quot;version&quot;: &quot;11.0.0&quot;, &quot;code&quot;: &quot;AMB&quot;, &quot;display&quot;: &quot;ambulatory&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;http://terminology.hl7.org/CodeSystem/v3-ActCode&quot;/&gt;&lt;version value=&quot;11.0.0&quot;/&gt;&lt;code value=&quot;AMB&quot;/&gt;&lt;display value=&quot;ambulatory&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-http://terminology.hl7.org/CodeSystem/v3-ActCode-HH\"> </a><code>http://terminology.hl7.org/CodeSystem/v3-ActCode</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"http://terminology.hl7.org/7.5.0/CodeSystem-v3-ActCode.html#v3-ActCode-HH\">HH</a></td><td>home health</td><td><div><p>Healthcare encounter that takes place in the residence of the patient or a designee</p>\n</div></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;http://terminology.hl7.org/CodeSystem/v3-ActCode&quot;, &quot;version&quot;: &quot;11.0.0&quot;, &quot;code&quot;: &quot;HH&quot;, &quot;display&quot;: &quot;home health&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;http://terminology.hl7.org/CodeSystem/v3-ActCode&quot;/&gt;&lt;version value=&quot;11.0.0&quot;/&gt;&lt;code value=&quot;HH&quot;/&gt;&lt;display value=&quot;home health&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-http://terminology.hl7.org/CodeSystem/v3-ActCode-VR\"> </a><code>http://terminology.hl7.org/CodeSystem/v3-ActCode</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"http://terminology.hl7.org/7.5.0/CodeSystem-v3-ActCode.html#v3-ActCode-VR\">VR</a></td><td>virtual</td><td><div><p>A patient encounter where the patient and the practitioner(s) are not in the same physical location. Examples include telephone conference, email exchange, robotic surgery, and televideo conference.</p>\n</div></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;http://terminology.hl7.org/CodeSystem/v3-ActCode&quot;, &quot;version&quot;: &quot;11.0.0&quot;, &quot;code&quot;: &quot;VR&quot;, &quot;display&quot;: &quot;virtual&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;http://terminology.hl7.org/CodeSystem/v3-ActCode&quot;/&gt;&lt;version value=&quot;11.0.0&quot;/&gt;&lt;code value=&quot;VR&quot;/&gt;&lt;display value=&quot;virtual&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr></table></div>"
+      },
+      "url" : "https://fhir.monespacesante.fr/ref/agenda/ValueSet/mes-mode-consultation",
+      "version" : "0.1.0",
+      "name" : "MESModeConsultationVS",
+      "title" : "Modes de consultation gérés par Mon espace santé",
+      "status" : "draft",
+      "date" : "2026-12-02T13:54:29+00:00",
+      "jurisdiction" : [{
+        "coding" : [{
+          "system" : "urn:iso:std:iso:3166",
+          "code" : "FR",
+          "display" : "France (la)"
+        }]
+      }],
+      "expansion" : {
+        "identifier" : "urn:uuid:bf0b0753-6481-4910-9bb1-01d15c1e15ef",
+        "timestamp" : "2026-12-02T13:55:12+00:00",
+        "total" : 3,
+        "offset" : 0,
+        "parameter" : [{
+          "name" : "displayLanguage",
+          "valueCode" : "en"
+        },
+        {
+          "name" : "count",
+          "valueInteger" : 1000
+        },
+        {
+          "name" : "offset",
+          "valueInteger" : 0
+        },
+        {
+          "name" : "excludeNested",
+          "valueBoolean" : false
+        },
+        {
+          "name" : "used-codesystem",
+          "valueUri" : "http://terminology.hl7.org/CodeSystem/v3-ActCode|11.0.0"
+        }],
+        "contains" : [{
+          "system" : "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+          "code" : "AMB",
+          "display" : "ambulatory"
+        },
+        {
+          "system" : "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+          "code" : "HH",
+          "display" : "home health"
+        },
+        {
+          "system" : "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+          "code" : "VR",
+          "display" : "virtual"
+        }]
+      }
+    }
+  }]
+}
