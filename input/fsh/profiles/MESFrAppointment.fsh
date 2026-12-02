@@ -7,14 +7,15 @@ Id: mes-appointment
 * contained ^slicing.discriminator.type = #value
 * contained ^slicing.discriminator.path = "meta.profile"
 * contained ^slicing.rules = #open
+* contained contains
+    sliceLocation 0..1 and
+    sliceHealthcareService 0..1 and
+    sliceOrganization 0..1 and
+    slicePractitioner 0..1
 * contained[sliceLocation] only MESFrLocation
-* contained[sliceLocation] ^sliceName = "sliceLocation"
 * contained[sliceHealthcareService] only MESFrHealthcareService
-* contained[sliceHealthcareService] ^sliceName = "sliceHealthcareService"
 * contained[sliceOrganization] only MESFrOrganization
-* contained[sliceOrganization] ^sliceName = "sliceOrganization"
 * contained[slicePractitioner] only MESFrPractitioner
-* contained[slicePractitioner] ^sliceName = "slicePractitioner"
 * identifier 1..
 * identifier ^slicing.discriminator.type = #value
 * identifier ^slicing.discriminator.path = "id"
