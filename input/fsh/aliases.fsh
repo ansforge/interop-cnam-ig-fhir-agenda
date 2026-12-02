@@ -6,3 +6,4 @@ Alias: $FrPractitioner = http://interopsante.org/fhir/StructureDefinition/FrPrac
 Alias: $fr-v2-0203 = http://interopsante.org/fhir/CodeSystem/fr-v2-0203
 Alias: $appointmentstatus = http://hl7.org/fhir/appointmentstatus
 Alias: $v3-ActCode = http://terminology.hl7.org/CodeSystem/v3-ActCode
+Alias: $fr-location-identifier-type = http://interopsante.org/fhir/CodeSystem/fr-location-identifier-type

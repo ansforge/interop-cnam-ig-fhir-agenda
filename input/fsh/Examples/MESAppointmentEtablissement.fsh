@@ -4,6 +4,8 @@ Usage: #inline
 Title: "Location - Centre de vaccination COVID"
 Description: "Lieu du rendez-vous : centre de vaccination COVID du 11e arrondissement."
 * id = "location1"
+* identifier.type.coding.system = $fr-location-identifier-type
+* identifier.type.coding.code = #INTRN
 * identifier.system = "http://example.org/sampleappointment-identifier"
 * identifier.value = "123"
 * name = "Centre de vaccination COVID"

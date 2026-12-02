@@ -4,6 +4,8 @@ Usage: #inline
 Title: "Location - Cabinet du docteur Careful"
 Description: "Lieu du rendez-vous : cabinet dentaire du docteur Careful."
 * id = "location1"
+* identifier.type.coding.system = $fr-location-identifier-type
+* identifier.type.coding.code = #INTRN
 * identifier.system = "http://example.org/sampleappointment-identifier"
 * identifier.value = "123"
 * name = "Cabinet du docteur Careful"

@@ -17,4 +17,3 @@ Id: mes-location
 * address.postalCode 1..1
 * address.country 0..1
 * telecom 0..*
-* telecom.value 0..1
