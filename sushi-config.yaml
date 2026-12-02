@@ -1,7 +1,7 @@
 # Documentation à propos de cette page : https://fshschool.org/docs/sushi/configuration/
 
 id: cnam.fhir.fr.agenda
-canonical: https://interop.esante.gouv.fr/ig/fhir/agenda # the last part of canonical and id must be the same
+canonical: https://fhir.monespacesante.fr/ref/agenda # the last part of canonical and id must be the same
 name: AgendaMES # Should be an acronym
 title: IG Agenda Mon espace santé
 description: "Guide d'implémentation FHIR de l'agenda (rendez-vous et évènements de santé) dans Mon espace santé, à destination de la CNAM."
@@ -15,6 +15,9 @@ copyrightYear: 2020+
 releaseLabel: ci-build 
 # le release label doit être conforme au cycle de vie de la doctrine du ci-sis. Cf. https://interop.esante.gouv.fr/ig/documentation/mod_bonnes_pratiques.html#release-dun-ig-fhir colonne "label de publication"
 # Valeurs permises : ci-build | draft | qa-preview | ballot | trial-use | release | update | normative+trial-use
+
+dependencies:
+  hl7.fhir.fr.core: 1.1.0
 
 jurisdiction: urn:iso:std:iso:3166#FR "France (la)"
 
@@ -43,9 +46,9 @@ pages:
     index.md:
         title: Accueil
     spec-fonctionnelle-intro.md:
-        title: Vue d'ensemble
+        title: Introduction
         spec-fonctionnelle-alimentation.md:
-            title: Alimentation
+            title: Description des flux
     spec-technique-intro.md:
         title: Introduction
         spec-technique-vue-ensemble.md:
@@ -69,7 +72,7 @@ menu:
     Accueil: index.html
     Vol. 1 - Etude fonctionnelle: 
         Introduction: spec-fonctionnelle-intro.html
-        Alimentation: spec-fonctionnelle-alimentation.html
+        Description des flux: spec-fonctionnelle-alimentation.html
     Vol. 2 - Détail des transactions: 
         Introduction: spec-technique-intro.html
         Vue d'ensemble: spec-technique-vue-ensemble.html
