@@ -46,9 +46,9 @@ pages:
     index.md:
         title: Accueil
     spec-fonctionnelle-intro.md:
-        title: Vue d'ensemble
+        title: Introduction
         spec-fonctionnelle-alimentation.md:
-            title: Alimentation
+            title: Description des flux
     spec-technique-intro.md:
         title: Introduction
         spec-technique-vue-ensemble.md:
@@ -72,7 +72,7 @@ menu:
     Accueil: index.html
     Vol. 1 - Etude fonctionnelle: 
         Introduction: spec-fonctionnelle-intro.html
-        Alimentation: spec-fonctionnelle-alimentation.html
+        Description des flux: spec-fonctionnelle-alimentation.html
     Vol. 2 - Détail des transactions: 
         Introduction: spec-technique-intro.html
         Vue d'ensemble: spec-technique-vue-ensemble.html
