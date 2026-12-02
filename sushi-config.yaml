@@ -1,7 +1,7 @@
 # Documentation à propos de cette page : https://fshschool.org/docs/sushi/configuration/
 
 id: cnam.fhir.fr.agenda
-canonical: https://interop.esante.gouv.fr/ig/fhir/agenda # the last part of canonical and id must be the same
+canonical: https://fhir.monespacesante.fr/ref/agenda # the last part of canonical and id must be the same
 name: AgendaMES # Should be an acronym
 title: IG Agenda Mon espace santé
 description: "Guide d'implémentation FHIR de l'agenda (rendez-vous et évènements de santé) dans Mon espace santé, à destination de la CNAM."
